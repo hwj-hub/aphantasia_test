@@ -1,0 +1,1539 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#6d28d9">
+<title>아판타시아 테스트 무료 · 머릿속 사과가 보이나요? 20문항으로 보는 상상 선명도 다섯 단계</title>
+<meta name="description" content="눈을 감고 떠올린 그림이 얼마나 선명한지 재는 무료 아판타시아 테스트입니다. 사람·과일 접시·우리 집·바닷가 네 장면 16문항을 80점 만점으로 매겨 아판타시아부터 하이퍼판타시아까지 다섯 단계로 알려 주고, 소리·촉감·냄새·맛까지 오감 상상 유형을 보여 줍니다. 사과 한 알 테스트 포함, 회원가입 없이 답은 이 기기에만.">
+<meta property="og:title" content="아판타시아 테스트 — 머릿속 사과, 얼마나 선명하게 보이나요?">
+<meta property="og:description" content="20문항, 3분. 상상 선명도 80점 만점 점수와 다섯 단계, 오감 상상 유형까지.">
+<meta property="og:type" content="website">
+<!-- 링크 미리보기 그림: 스크래퍼는 절대 주소만 읽으므로 배포 주소로 적는다. 그림은 make_thumbnail.py 가 만든 og-image.png(1200×630) -->
+<meta property="og:image" content="https://hwj-hub.github.io/aphantasia_test/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="아판타시아 테스트 — 선명도가 다른 다섯 개의 머릿속 사과">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='88'%3E%F0%9F%8D%8E%3C/text%3E%3C/svg%3E">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  color-scheme:light dark;
+  --bg:#f5f3fb; --card:#fff; --card2:#faf9fd; --fg:#1f1b2e; --muted:#5b5670; --line:#e3deef;
+  --accent:#6d28d9; --accent2:#be185d; --afg:#fff;
+  --tp0:#16a34a; --tp1:#0d9488; --tp2:#ca8a04; --tp3:#ea580c; --tp4:#e11d48; --tp5:#9d174d;
+  --lv0:#16a34a; --lv1:#ca8a04; --lv2:#ea580c; --lv3:#dc2626;
+  --ok:#0f766e; --okbg:#e6f3f1; --warn:#b45309; --warnbg:#fef4e6; --danger:#c81e1e; --dangerbg:#fdecec;
+  --info:#475569; --infobg:#eef1f6;
+  --shadow:0 1px 2px rgba(36,24,16,.05),0 8px 24px -14px rgba(36,24,16,.32);
+  --r:16px;
+}
+@media (prefers-color-scheme:dark){
+ :root{
+  --bg:#100d18; --card:#1b1727; --card2:#15121f; --fg:#f1eefb; --muted:#b9b3cc; --line:#322b45;
+  --accent:#c4b5fd; --accent2:#f9a8d4; --afg:#2a1065;
+  --tp0:#4ade80; --tp1:#2dd4bf; --tp2:#facc15; --tp3:#fb923c; --tp4:#fb7185; --tp5:#f472b6;
+  --lv0:#4ade80; --lv1:#facc15; --lv2:#fb923c; --lv3:#f87171;
+  --ok:#34d399; --okbg:#0f2a22; --warn:#fbbf24; --warnbg:#2a2110; --danger:#f87171; --dangerbg:#2c1414;
+  --info:#c3ccd8; --infobg:#1f242e;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 30px -16px rgba(0,0,0,.8);
+ }
+}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);line-height:1.55;word-break:keep-all;overflow-wrap:anywhere;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo",Roboto,sans-serif;
+  -webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+.wrap{max-width:1180px;margin:0 auto;padding:0 14px calc(70px + env(safe-area-inset-bottom))}
+.hide{display:none !important}
+.nw{white-space:nowrap}
+
+/* ══ 광고 슬롯 ══ 자리만 비워 두고 화면 폭에 맞는 크기를 AD 가 채운다.
+   크기를 미리 잡아 두어 광고가 늦게 떠도 화면이 밀리지 않는다(애드핏: 광고 공간은 고정되어야 함) */
+.ad-slot{display:flex;align-items:center;justify-content:center;margin:10px auto;max-width:100%}
+.ad-top{width:320px;height:50px;max-width:100%}
+.ad-ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;border:1px dashed var(--line);
+  border-radius:8px;background:var(--card2);color:var(--muted);font-size:11px;letter-spacing:.08em;font-weight:600}
+/* ── 인앱 브라우저 안내 띠 ── 앱 안 WebView 는 파일을 내려받지 못한다 */
+.iabar{display:none;align-items:center;gap:10px;margin:10px 0 0;padding:11px 12px;border-radius:12px;
+  background:var(--warnbg);border:1px solid color-mix(in srgb,var(--warn) 34%,transparent);line-height:1.5}
+body.inapp .iabar{display:flex}
+.iabar .ia-t{flex:1 1 auto;min-width:0;font-size:12.5px;font-weight:700;color:var(--fg)}
+.iabar .ia-t small{display:block;font-size:11.5px;font-weight:600;color:var(--muted);margin-top:2px}
+.iabar .ia-go{flex:0 0 auto;font:inherit;font-size:12.5px;font-weight:800;color:#fff;border:0;border-radius:999px;
+  padding:9px 14px;min-height:38px;cursor:pointer;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+@media (prefers-color-scheme:dark){.iabar .ia-go{color:var(--afg)}}
+/* 닫기는 휴대폰에서 누르기 쉽게 36px(터치 대상 최소) */
+.iabar .ia-x{flex:0 0 auto;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:transparent;
+  color:var(--muted);font:inherit;font-size:12px;line-height:1;cursor:pointer}
+/* ── 앱 안에서 열었을 때 막는 창 ── 토스트(z-index 99)보다는 아래에 둔다 */
+.iamodal{position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;padding:18px;
+  background:rgba(8,14,20,.72);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+body.ia-lock{overflow:hidden}
+body.ia-lock .iamodal{display:flex}
+body.ia-lock .wrap{pointer-events:none}
+.iasheet{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);
+  width:100%;max-width:420px;max-height:92vh;overflow:auto;padding:22px 18px 16px;text-align:center}
+.iasheet .iaic{font-size:34px;line-height:1;margin-bottom:10px}
+.iasheet h2{font-size:17.5px;font-weight:800;letter-spacing:-.02em;margin:0 0 10px;line-height:1.45}
+.iap{font-size:13.5px;font-weight:600;color:var(--muted);line-height:1.7;margin:0 0 14px}
+.iap b{color:var(--fg);font-weight:800}
+.iasteps{text-align:left;margin:0 0 16px;padding:12px 14px 12px 32px;border-radius:12px;background:var(--card2);
+  font-size:13px;font-weight:600;color:var(--muted);line-height:1.7}
+.iasteps li+li{margin-top:5px}
+.iasteps b{color:var(--fg);font-weight:800}
+.iabtn{display:block;width:100%;font:inherit;font-size:15px;font-weight:800;color:#fff;border:0;border-radius:12px;
+  padding:14px;min-height:52px;cursor:pointer;background:linear-gradient(135deg,var(--accent),var(--accent2));
+  box-shadow:var(--shadow)}
+@media (prefers-color-scheme:dark){.iabtn{color:var(--afg)}}
+.iafine{margin:12px 0 0;font-size:12px;font-weight:600;color:var(--muted);line-height:1.6}
+.iafine button{font:inherit;font-size:12px;font-weight:700;color:var(--muted);background:none;border:0;padding:6px 8px;
+  text-decoration:underline;cursor:pointer;min-height:36px}
+.dwarn{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:var(--warnbg);font-size:12.5px;font-weight:700;line-height:1.6}
+/* 문장 속 단추라 줄 높이는 그대로 두고(음수 여백) 누르는 면만 넓힌다 */
+.dwarn button{font:inherit;font-size:12.5px;font-weight:800;color:var(--accent);background:none;border:0;padding:9px 2px;margin:-9px 0;
+  text-decoration:underline;cursor:pointer}
+.ad-lab{display:block;text-align:center;font-size:9.5px;font-weight:700;letter-spacing:.14em;color:var(--muted);opacity:.7;margin:12px 0 -4px}
+body.no-ad .ad-slot,.ad-none{display:none !important}
+/* PC 옆 칸 맨 위 320×50 (좁은 화면에서는 숨긴다) */
+@media (max-width:979px){#ad-side{display:none}}
+@media (min-width:980px){#ad-side{margin:14px auto 0}}
+
+/* ── 하단 오버형 ── 콘텐츠를 가리지 않도록 본문 아래 여백을 같이 늘린다(애드핏: 콘텐츠를 덮는 배치 금지).
+   문항에 답하는 중·결과 카드를 보는 중에는 띄우지 않는다 — 핵심 행동 중 광고 노출 금지 조항 */
+#anchor{position:fixed;left:0;right:0;bottom:0;z-index:45;display:flex;align-items:center;justify-content:center;
+  background:var(--card);border-top:1px solid var(--line);box-shadow:0 -8px 22px -14px rgba(0,0,0,.55);
+  padding:8px 4px calc(8px + env(safe-area-inset-bottom));transform:translateY(120%);
+  /* 내려가 있어도 「광고」 라벨(top:-11px)과 닫기(top:-38px)는 바 위쪽에 붙어 있어 화면에 걸쳐 보인다 → 통째로 감춘다.
+     미끄러져 내려간 뒤(.22s) 감추고, 올라올 때는 바로 보이게 한다.
+     ins 는 바가 올라온 뒤에 preload 로 만들므로 애드핏 보임 검사와는 무관하다 */
+  visibility:hidden;pointer-events:none;transition:transform .22s,visibility 0s linear .22s}
+#anchor.on{transform:none;visibility:visible;pointer-events:auto;transition:transform .22s,visibility 0s}
+#anchor .ad-slot{margin:0}
+#anchor .amk{position:absolute;left:10px;top:-11px;font-size:9px;font-weight:700;letter-spacing:.1em;color:var(--muted);
+  background:var(--card);border:1px solid var(--line);border-radius:5px;padding:0 5px;line-height:15px}
+/* 닫기는 광고 영역 밖에 둔다 — 광고 안에 닫기 버튼을 넣는 것은 금지(오클릭 방지) */
+#anchor .axl{position:absolute;right:6px;top:-38px;width:36px;height:36px;border-radius:50%;cursor:pointer;
+  border:1px solid var(--line);background:var(--card);color:var(--muted);font-size:13px;line-height:1;box-shadow:var(--shadow)}
+#anchor .axl::before{content:'';position:absolute;inset:-6px}
+body.anch .wrap{padding-bottom:calc(124px + env(safe-area-inset-bottom))}
+body.anch #toast{bottom:calc(118px + env(safe-area-inset-bottom))}
+@media (min-width:980px){#anchor{display:none}}
+
+/* ── 저장 완료 카드 ── 화면을 덮지 않고 본문 흐름 안에 펼친다(애드핏: 콘텐츠를 덮거나 가리는 영역에 광고 배치 금지) */
+#doneCard{border-color:color-mix(in srgb,var(--ok) 40%,var(--line))}
+#doneCard .ad-lab{margin-top:16px}
+.dmsg{margin:0 0 10px;font-size:14px;font-weight:700;line-height:1.6}
+.dsteps{margin:0;padding:0 0 0 20px;font-size:13px;font-weight:600;line-height:1.75;color:var(--muted)}
+.dsteps b{color:var(--fg);font-weight:800}
+
+
+/* ══════════ 머리 ══════════ */
+header{text-align:center;padding:16px 0 2px}
+.logo{display:inline-flex;align-items:center;gap:10px;margin:0;font-size:23px;font-weight:800;letter-spacing:-.02em}
+.logo .ico{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-size:18px;
+  background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:var(--shadow)}
+.tag{margin:6px 0 0;font-size:13.5px;font-weight:600;color:var(--muted)}
+.tag b{color:var(--fg)}
+
+/* ══════════ 틀 ══════════ */
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:6px}
+@media (min-width:980px){.grid{grid-template-columns:minmax(0,1fr) 340px;align-items:start}
+  .side{position:sticky;top:12px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:18px 16px;margin:0 0 14px}
+@media (min-width:600px){.card{padding:22px 22px}}
+.card h2{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 12px;font-size:17px;font-weight:800;letter-spacing:-.02em}
+.card h3{font-size:15px;font-weight:800;margin:18px 0 8px}
+.muted{color:var(--muted)}
+.small{font-size:12.5px}
+
+/* ══════════ 단추 ══════════ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font:inherit;font-size:14.5px;font-weight:800;
+  min-height:46px;padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card2);color:var(--fg);cursor:pointer}
+.btn:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.btn.pri{border:0;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:var(--shadow)}
+@media (prefers-color-scheme:dark){.btn.pri{color:var(--afg)}}
+.btn.big1{width:100%;min-height:54px;font-size:16.5px}
+.btn:focus-visible,.opt:focus-visible,.mini:focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 60%,transparent);outline-offset:2px}
+.mini{font:inherit;font-size:12.5px;font-weight:700;color:var(--muted);background:none;border:1px solid var(--line);border-radius:999px;
+  padding:6px 12px;min-height:36px;cursor:pointer}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.actions .btn{flex:1 1 150px}
+
+/* ══════════ 시작 카드 ══════════ */
+.lead{margin:0 0 14px;font-size:14px;font-weight:600;line-height:1.7;color:var(--muted)}
+.lead b{color:var(--fg)}
+.facts{display:flex;flex-wrap:wrap;gap:6px 14px;margin:12px 0 0;padding:0;list-style:none;font-size:12.5px;font-weight:700;color:var(--muted)}
+.facts li::before{content:'✓ ';color:var(--ok)}
+.last{margin:14px 0 0;padding:11px 13px;border-radius:12px;background:var(--infobg);font-size:13px;font-weight:700;line-height:1.6}
+.last button{font:inherit;font-size:13px;font-weight:800;color:var(--accent);background:none;border:0;padding:8px 2px;margin:-8px 0;text-decoration:underline;cursor:pointer}
+
+/* ══════════ 문항 카드 ══════════ */
+.qtop{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.qbar{flex:1 1 auto;height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.qbar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .25s}
+.qnum{flex:0 0 auto;font-size:13px;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums}
+.qarea{display:inline-block;font-size:11.5px;font-weight:800;padding:3px 10px;border-radius:99px;margin:0 0 8px;
+  background:var(--card2);border:1px solid var(--line);color:var(--muted)}
+.qhint{margin:0 0 6px;font-size:12.5px;font-weight:700;color:var(--muted)}
+.qtext{margin:0 0 16px;min-height:3.2em;font-size:19px;font-weight:800;line-height:1.55;letter-spacing:-.02em}
+@media (min-width:600px){.qtext{font-size:20.5px}}
+.qrow{display:flex;align-items:center;gap:14px;margin:4px 0 16px}
+.qrow .qtext{margin:0;flex:1;min-width:0;display:flex;align-items:center}
+.qill{position:relative;flex:0 0 auto;width:76px;height:76px;border-radius:22px;display:grid;place-items:center;
+  font-family:'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif;animation:qpop .35s ease-out}
+.qill .m{font-size:42px;line-height:1}
+.qill .b{position:absolute;right:-6px;bottom:-6px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;
+  font-size:18px;line-height:1;background:var(--card);box-shadow:0 2px 6px rgba(0,0,0,.18)}
+@keyframes qpop{from{transform:scale(.82);opacity:.2}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.qill{animation:none}}
+@media (max-width:380px){.qill{width:64px;height:64px;border-radius:18px}.qill .m{font-size:36px}}
+.opts{display:grid;gap:8px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;font:inherit;font-size:15.5px;font-weight:800;
+  min-height:52px;padding:10px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--card2);color:var(--fg);cursor:pointer}
+.opt .dot{flex:0 0 auto;width:22px;height:22px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center}
+.opt .em{flex:0 0 auto;font-size:24px;line-height:1;width:28px;text-align:center;font-family:'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif}
+.opt .pips{margin-left:auto;display:flex;gap:3px;flex:0 0 auto}
+.opt .pips i{width:7px;height:16px;border-radius:3px;background:var(--line)}
+.opt .k{margin-left:8px;font-size:11px;font-weight:700;color:var(--muted);opacity:.75}
+@media (hover:none){.opt .k{display:none}}
+.opt:hover{border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}
+.opt.on{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--card))}
+.opt.on .dot{border-color:var(--accent);background:var(--accent)}
+.opt.on .dot::after{content:'';width:8px;height:8px;border-radius:50%;background:#fff}
+.qnav{display:flex;justify-content:space-between;gap:8px;margin-top:14px}
+
+/* ══════════ 결과 카드 ══════════ */
+.rhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 6px;font-size:12.5px;font-weight:700;color:var(--muted)}
+.lvl{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;margin:14px 0 4px}
+.lvl .badge{font-size:14px;font-weight:900;padding:5px 12px;border-radius:99px;color:#fff;background:var(--lvc,var(--lv0))}
+@media (prefers-color-scheme:dark){.lvl .badge{color:#1a1208}}
+.lvl .sc{font-size:15px;font-weight:800}
+.lvl .sc b{font-size:22px;font-variant-numeric:tabular-nums}
+.lsum{margin:6px 0 0;font-size:14.5px;font-weight:600;line-height:1.7}
+.type{display:flex;gap:12px;align-items:flex-start;margin:16px 0 0;padding:14px;border-radius:14px;background:var(--card2);border:1px solid var(--line)}
+.type{align-items:center}
+.type .te{flex:0 0 auto;width:96px;height:96px;border-radius:22px;background:radial-gradient(circle at 50% 40%,#fff7ed,#fee2e2);display:grid;place-items:center}
+@media (prefers-color-scheme:dark){.type .te{background:radial-gradient(circle at 50% 40%,#4a1d14,#2c100c)}}
+.type .te svg{width:88px;height:88px;display:block}
+.type .te svg{animation:tbob 2.6s ease-in-out infinite}
+@keyframes tbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@media (prefers-reduced-motion:reduce){.type .te svg{animation:none}}
+.type h3{margin:0 0 4px;font-size:17px}
+.type p{margin:0;font-size:13.5px;font-weight:600;line-height:1.7;color:var(--muted)}
+.bars{display:grid;gap:12px;margin:6px 0 0}
+.bar .bt{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:13.5px;font-weight:800}
+.bar .bt span{font-size:12px;font-weight:700;color:var(--muted)}
+.bar .bt b{font-variant-numeric:tabular-nums}
+.bar .tr{position:relative;height:12px;border-radius:99px;background:var(--line);margin-top:5px;overflow:hidden}
+.bar .tr i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:99px;background:var(--bc,var(--lv0));transition:width .9s cubic-bezier(.2,.8,.2,1)}
+.bar .tr::after{content:'';position:absolute;left:50%;top:-2px;bottom:-2px;width:2px;background:var(--card);opacity:.9}
+.bnote{margin:8px 0 0;font-size:12px;font-weight:600;color:var(--muted);line-height:1.6}
+.tips{margin:6px 0 0;padding:0;list-style:none;counter-reset:t}
+.tips li{position:relative;padding:10px 0 10px 34px;border-bottom:1px dashed var(--line);font-size:14px;font-weight:600;line-height:1.65}
+.tips li:last-child{border-bottom:0}
+.tips li::before{counter-increment:t;content:counter(t);position:absolute;left:0;top:10px;width:24px;height:24px;border-radius:50%;
+  display:grid;place-items:center;font-size:12px;font-weight:900;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+@media (prefers-color-scheme:dark){.tips li::before{color:var(--afg)}}
+.tips a{color:var(--accent);font-weight:800}
+.help{margin:16px 0 0;padding:13px 14px;border-radius:14px;background:var(--dangerbg);border:1px solid color-mix(in srgb,var(--danger) 30%,transparent);
+  font-size:13.5px;font-weight:600;line-height:1.7}
+.help.soft{background:var(--warnbg);border-color:color-mix(in srgb,var(--warn) 30%,transparent)}
+.help b{font-weight:900}
+.help ul{margin:6px 0 0;padding:0 0 0 18px}
+.help a{color:inherit;font-weight:900}
+.cmp{margin:14px 0 0;padding:11px 13px;border-radius:12px;background:var(--infobg);font-size:13.5px;font-weight:700;line-height:1.6}
+.cmp .up{color:var(--danger)} .cmp .dn{color:var(--ok)}
+.disc{margin:14px 0 0;font-size:12px;font-weight:600;color:var(--muted);line-height:1.65}
+
+/* 강점·조심할 점 */
+.two{display:grid;gap:4px 16px}
+@media (min-width:600px){.two{grid-template-columns:1fr 1fr}}
+ul.chk{margin:6px 0 0;padding:0;list-style:none}
+ul.chk li{position:relative;padding:7px 0 7px 26px;font-size:14px;font-weight:600;line-height:1.6;border-bottom:1px dashed var(--line)}
+ul.chk li:last-child{border-bottom:0}
+ul.chk li::before{content:'✓';position:absolute;left:4px;top:7px;font-weight:900;color:var(--ok)}
+ul.chk.warn li::before{content:'!';left:8px;color:var(--warn)}
+.hist .he{flex:0 0 auto;font-size:16px;line-height:1;font-family:'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif}
+
+/* 친구가 보낸 결과 */
+#friendCard{border-color:color-mix(in srgb,var(--accent) 40%,var(--line))}
+.fhi{margin:0 0 4px;font-size:13px;font-weight:800;color:var(--accent)}
+
+/* ══════════ 옆 칸 ══════════ */
+.hist{margin:0;padding:0;list-style:none}
+.hist li{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:13px;font-weight:700}
+.hist li:last-child{border-bottom:0}
+.hist .hd{flex:0 0 auto;width:76px;color:var(--muted);font-variant-numeric:tabular-nums}
+.hist .hb{flex:1 1 auto;height:9px;border-radius:99px;background:var(--line);overflow:hidden}
+.hist .hb i{display:block;height:100%;border-radius:99px}
+.hist .hs{flex:0 0 auto;width:52px;text-align:right;font-variant-numeric:tabular-nums}
+.how dl{margin:0;font-size:13px;line-height:1.6}
+.how dt{font-weight:800;margin-top:8px}
+.how dt:first-child{margin-top:0}
+.how dd{margin:2px 0 0;color:var(--muted);font-weight:600}
+.lvls{margin:10px 0 0;padding:0;list-style:none;font-size:12.5px;font-weight:700}
+.lvls li{display:flex;align-items:center;gap:8px;padding:4px 0}
+.lvls i{width:12px;height:12px;border-radius:4px;flex:0 0 auto}
+
+/* ══════════ 안내 글 ══════════ */
+#info .card p,#info .card li{font-size:14.5px;line-height:1.8}
+#info .card p{margin:0 0 10px}
+#info ul,#info ol{padding-left:20px;margin:0 0 10px}
+.tbl{overflow-x:auto;margin:0 0 12px}
+.tbl table{border-collapse:collapse;width:100%;min-width:520px;font-size:13.5px}
+.tbl th,.tbl td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;line-height:1.6}
+.tbl th{background:var(--card2);font-weight:800;white-space:nowrap}
+.faq details{border-bottom:1px solid var(--line);padding:4px 0}
+.faq summary{cursor:pointer;font-size:15px;font-weight:800;padding:10px 0;min-height:44px;line-height:1.5}
+.faq details p{margin:0 0 10px;font-size:14px;line-height:1.8;color:var(--muted);font-weight:600}
+.rel{display:flex;flex-wrap:wrap;gap:8px}
+.rel a{display:inline-flex;align-items:center;min-height:40px;padding:8px 13px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card2);color:var(--fg);font-size:13.5px;font-weight:700;text-decoration:none}
+.rel a:hover{border-color:var(--accent)}
+footer{text-align:center;font-size:12px;font-weight:600;color:var(--muted);padding:6px 0 18px;line-height:1.7}
+
+#toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,20px);z-index:99;max-width:min(92vw,460px);
+  padding:11px 16px;border-radius:12px;background:#1f1b17;color:#fff;font-size:13.5px;font-weight:700;line-height:1.5;
+  box-shadow:0 10px 30px -10px rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){.bar .tr i,.qbar i,.mdot{transition:none}}
+@media print{.ad-slot,#anchor,.iabar,header .tag,.actions,.side,#info,footer{display:none !important}}
+
+/* 친구와 견주기 */
+.vs{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:6px 10px;margin:12px 0 0;padding:14px;border-radius:14px;
+  background:color-mix(in srgb,var(--accent) 7%,var(--card));border:1.5px dashed color-mix(in srgb,var(--accent) 40%,transparent)}
+.vs .vp{text-align:center;min-width:0}
+.vs .vp small{display:block;font-size:12px;font-weight:800;color:var(--muted)}
+.vs .vp b{display:block;font-size:30px;font-weight:900;font-variant-numeric:tabular-nums}
+.vs .vp.me b{color:var(--accent)}
+.vs .vp span{display:block;font-size:12px;font-weight:700;color:var(--muted)}
+.vs .vx{font-size:14px;font-weight:900;color:var(--accent2)}
+.vs .vl{grid-column:1 / -1;margin:4px 0 0;text-align:center;font-size:14.5px;font-weight:700}
+.bar .tb{font-style:normal;font-size:11px;font-weight:900;color:#fff;background:var(--accent);padding:2px 7px;border-radius:99px;margin-left:4px;vertical-align:1px}
+@media (prefers-color-scheme:dark){.bar .tb{color:var(--afg)}}
+/* ══════════ 아판타시아 테스트 전용 ══════════ */
+/* 시작 카드 — 사과 한 알 테스트 다섯 칸 */
+.apg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:0 0 4px}
+.ap{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 2px 7px;border-radius:14px;border:1.5px solid var(--line);
+  background:var(--card2);color:var(--fg);font:inherit;cursor:pointer;min-height:48px;min-width:0}
+.ap svg{width:100%;max-width:72px;height:auto;display:block}
+.ap b{font-size:15px;font-weight:900;line-height:1.2}
+.ap small{font-size:11px;font-weight:700;color:var(--muted);line-height:1.25;text-align:center}
+.ap:hover{border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}
+.ap.on{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 11%,var(--card))}
+.ap.on b{color:var(--accent)}
+.ap:focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 60%,transparent);outline-offset:2px}
+@media (max-width:360px){.ap small{font-size:10px}}
+#startCard .ctxn{margin:8px 0 0}
+#startCard .ctxn b{color:var(--fg)}
+
+/* 문항 그림 바탕 — 장면·감각마다 색 */
+.qill.p-pe{background:linear-gradient(145deg,#fce7f3,#fbcfe8)}.qarea.g-pe{color:#be185d}
+.qill.p-ob{background:linear-gradient(145deg,#fee2e2,#fecaca)}.qarea.g-ob{color:#b91c1c}
+.qill.p-pl{background:linear-gradient(145deg,#fef3c7,#fde68a)}.qarea.g-pl{color:#b45309}
+.qill.p-na{background:linear-gradient(145deg,#e0f2fe,#bae6fd)}.qarea.g-na{color:#0369a1}
+.qill.p-au{background:linear-gradient(145deg,#dbeafe,#bfdbfe)}.qarea.g-au{color:#1d4ed8}
+.qill.p-to{background:linear-gradient(145deg,#ffedd5,#fed7aa)}.qarea.g-to{color:#c2410c}
+.qill.p-sm{background:linear-gradient(145deg,#dcfce7,#bbf7d0)}.qarea.g-sm{color:#15803d}
+.qill.p-ta{background:linear-gradient(145deg,#fef9c3,#fef08a)}.qarea.g-ta{color:#a16207}
+@media (prefers-color-scheme:dark){
+  .qill.p-pe{background:#4a1436}.qarea.g-pe{color:#f9a8d4}
+  .qill.p-ob{background:#4c1616}.qarea.g-ob{color:#fca5a5}
+  .qill.p-pl{background:#463a10}.qarea.g-pl{color:#fcd34d}
+  .qill.p-na{background:#0c3a52}.qarea.g-na{color:#7dd3fc}
+  .qill.p-au{background:#1a2f5c}.qarea.g-au{color:#93c5fd}
+  .qill.p-to{background:#4a2410}.qarea.g-to{color:#fdba74}
+  .qill.p-sm{background:#123d22}.qarea.g-sm{color:#86efac}
+  .qill.p-ta{background:#40390c}.qarea.g-ta{color:#fde047}
+}
+.qhint{font-size:13px;line-height:1.6}
+.qhint b{color:var(--fg)}
+.qtext{min-height:2.4em}
+/* 보기 칸 — 문항 그림을 선명도 다섯 단계로. 눈을 감은 어둠 속에 뜬 그림처럼 어두운 칸에 올린다 */
+.opt .vt{flex:0 0 auto;width:44px;height:44px;border-radius:13px;display:grid;place-items:center;overflow:hidden;
+  background:radial-gradient(circle at 50% 42%,#27304a,#0b1020);font-family:'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif}
+.opt .vt i{font-style:normal;font-size:26px;line-height:1}
+.vt.v1{border:1.5px dashed #64748b}
+.vt.v1 i{opacity:0}
+.vt.v2 i{filter:grayscale(1) blur(2.6px);opacity:.5}
+.vt.v3 i{filter:grayscale(.55) blur(1.3px);opacity:.8}
+.vt.v4 i{filter:saturate(.95) blur(.35px)}
+.vt.v5 i{filter:saturate(1.3) contrast(1.05);transform:scale(1.12)}
+.vt.v5{box-shadow:0 0 0 2px #fde68a,0 0 10px rgba(253,230,138,.55)}
+.opt .ot{flex:1;min-width:0;line-height:1.4}
+.opt .ot small{display:block;font-size:12.5px;font-weight:600;color:var(--muted);margin-top:1px}
+.opt{min-height:60px;padding:8px 12px}
+
+/* 결과 머리 — 머릿속 화면 + 점수 */
+.hero{display:flex;align-items:center;gap:16px;margin:8px 0 6px;padding:16px;border-radius:18px;
+  background:color-mix(in srgb,var(--agc,var(--accent)) 9%,var(--card));border:1.5px solid color-mix(in srgb,var(--agc,var(--accent)) 30%,transparent)}
+#fBody .hero{display:flex;padding:14px;margin-top:4px}
+#fBody .hart{width:112px;height:105px}
+.hart{flex:0 0 auto;width:144px;height:135px}
+.hart svg{width:100%;height:100%;display:block;animation:hbob 2.8s ease-in-out infinite}
+@keyframes hbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){.hart svg{animation:none}}
+.htx{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}
+.htx small{flex:0 0 100%;font-size:14px;font-weight:800;color:var(--muted)}
+.htx .hp{font-size:26px;font-weight:900;line-height:1;white-space:nowrap}
+.htx .hp b{font-size:62px;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.htx .hp em{font-style:normal;font-size:14px;font-weight:700;color:var(--muted);margin-left:6px}
+.htx .badge{flex:0 0 auto;margin-top:8px;font-size:14px;font-weight:900;color:#fff;padding:6px 13px;border-radius:99px}
+.htx .term{flex:0 0 100%;margin-top:6px;font-size:13px;font-weight:700;color:var(--muted)}
+@media (max-width:380px){.hart{width:108px;height:101px}.htx .hp b{font-size:50px}.hero{gap:12px;padding:14px 12px}}
+
+/* 다섯 단계 사다리 */
+.ladder{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:10px 0 2px;padding:0;list-style:none}
+.ladder li{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 2px 7px;border-radius:12px;background:var(--card2);
+  border:1px solid var(--line);text-align:center;opacity:.62;min-width:0}
+.ladder li i{font-style:normal;font-size:20px;line-height:1.1;font-family:'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif}
+.ladder li span{font-size:11px;font-weight:800;line-height:1.3}
+.ladder li small{font-size:10px;font-weight:700;color:var(--muted)}
+.ladder li.on{opacity:1;border:2px solid var(--sc);background:color-mix(in srgb,var(--sc) 13%,var(--card));transform:translateY(-2px)}
+.ladder li.on span{color:var(--sc)}
+@media (prefers-color-scheme:dark){.ladder li.on span{color:var(--fg)}}
+
+/* 막대 */
+.bar .bl{display:inline-flex;align-items:center;gap:6px}
+.bar .be{font-style:normal;font-size:17px;font-family:'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif}
+.bar .tr::after{display:none}
+.ctxn{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:var(--infobg);font-size:13px;font-weight:600;line-height:1.65;color:var(--muted)}
+.ctxn b{color:var(--fg);font-weight:800}
+
+/* 상상 유형 */
+.type{margin:14px 0 0}
+.type .te{width:76px;height:76px;font-size:46px;line-height:1;background:color-mix(in srgb,var(--agc,var(--accent)) 14%,var(--card));font-family:'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif}
+@media (prefers-color-scheme:dark){.type .te{background:color-mix(in srgb,var(--agc,var(--accent)) 26%,var(--card))}}
+.type h3{font-size:19px}
+.type p.ts{font-size:14px;font-weight:700}
+#info .ctxn{margin:0 0 10px;font-size:13.5px}
+.tbl em{font-style:normal;color:var(--muted);font-size:12px}
+.tbl table{min-width:0}
+.tbl td:first-child{white-space:nowrap}
+
+/* 안내 글 — 사과 다섯 단계 */
+.aprow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:0 0 12px !important;padding:0 !important;list-style:none}
+.aprow li{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;min-width:0}
+.aprow svg{width:100%;max-width:96px;height:auto;display:block}
+.aprow b{font-size:15px;font-weight:900}
+.aprow small{font-size:11.5px;font-weight:700;color:var(--muted);line-height:1.3}
+#info .aprow li{font-size:12px;line-height:1.3}
+
+/* 친구와 견주기 */
+.vs{align-items:start}
+.vs .vx{align-self:center}
+.vs .vp svg{width:92px;height:86px;display:block;margin:4px auto}
+.vs .vp b{font-size:26px}
+
+/* 옆 칸 */
+.hist .hd{width:58px}
+.hist .hs{width:46px}
+.sladder{margin:0;padding:0;list-style:none;display:grid;gap:5px}
+.sladder li{display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:10px;background:color-mix(in srgb,var(--sc) 10%,var(--card));
+  border-left:4px solid var(--sc);font-size:13px}
+.sladder i{font-style:normal;font-size:17px;font-family:'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif}
+.sladder span{min-width:0}
+.sladder b{display:block;font-weight:800}
+.sladder em{display:block;font-style:normal;font-size:11.5px;font-weight:600;color:var(--muted)}
+.sladder small{margin-left:auto;flex:0 0 auto;font-size:11.5px;font-weight:700;color:var(--muted)}
+.keys{margin:0;padding:0;list-style:none}
+.keys li{display:flex;gap:9px;align-items:flex-start;padding:7px 0;border-bottom:1px dashed var(--line);font-size:13px;line-height:1.45}
+.keys li:last-child{border-bottom:0}
+.keys i{font-style:normal;font-size:19px;line-height:1.2;font-family:'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif}
+.keys b{display:block;font-weight:800}
+.keys small{display:block;font-size:11.5px;font-weight:600;color:var(--muted)}
+#info .keys{padding:0;margin:0 0 4px}
+#info .keys li{font-size:14px;line-height:1.5}
+#info .keys small{font-size:12.5px}
+@media (min-width:600px){#info .keys.two6{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<!-- 인앱 브라우저 안내 띠 — 앱 안에서는 결과 그림 저장이 막힐 수 있다(테스트·링크 복사는 앱 안에서도 된다) -->
+<div class="iabar" id="iabar" role="note">
+  <div class="ia-t"><span id="iaMsg">앱 안에서는 결과 그림 저장이 안 될 수 있어요.</span><small id="iaSub">테스트와 결과 링크 복사는 그대로 돼요.</small></div>
+  <button class="ia-go" id="iaGo" type="button">다른 브라우저로 열기</button>
+  <button class="ia-x" id="iaX" type="button" aria-label="안내 닫기">✕</button>
+</div>
+<!-- 광고 자리 ① 맨 위 · 320×50 (모바일·PC 같은 크기) -->
+<div class="ad-slot ad-top" id="ad-top"></div>
+
+<header>
+  <h1 class="logo"><span class="ico" aria-hidden="true">🍎</span>아판타시아 테스트</h1>
+  <p class="tag"><b>20문항 · 3분</b> · 머릿속 그림이 얼마나 선명한지 <b>80점 만점</b>과 다섯 단계로</p>
+</header>
+
+<div class="grid">
+<main id="main">
+  <!-- ══════════ 친구가 보낸 결과 (#r=) ══════════ -->
+  <section class="card hide" id="friendCard" aria-live="polite">
+    <p class="fhi">친구가 보낸 상상 선명도 결과</p>
+    <div id="fBody"></div>
+    <button class="btn pri big1" id="fGo" type="button" style="margin-top:16px">나도 상상 선명도 재 보기</button>
+  </section>
+
+  <!-- ══════════ 시작 ══════════ -->
+  <section class="card" id="startCard">
+    <h2>머릿속 사과, 얼마나 선명하게 보이나요?</h2>
+    <p class="lead">눈을 감고 <b>빨간 사과 한 알</b>을 3초만 떠올려 보세요. 머릿속에 뜬 사과는 아래 다섯 그림 중 어느 쪽에 가까운가요? 번호를 눌러 보세요.</p>
+    <div class="apg" id="appleG" role="radiogroup" aria-label="사과 한 알 테스트 — 머릿속 사과와 가까운 그림"></div>
+    <p class="ctxn hide" id="appleSay" role="status"></p>
+    <p class="lead" style="margin-top:14px">사과가 전혀 보이지 않는 것을 <b>아판타시아</b>, 진짜처럼 보이는 것을 <b>하이퍼판타시아</b>라고 해요. 사람·과일 접시·우리 집·바닷가 <b>네 장면</b>을 떠올려 보면 내 자리가 어디쯤인지 점수로 알 수 있어요.</p>
+    <button class="btn pri big1" id="startBtn" type="button">20문항 테스트 시작</button>
+    <ul class="facts"><li>20문항 · 약 3분</li><li>다섯 단계 · 유형 여섯</li><li>회원가입 없음</li><li>답은 이 기기에만</li></ul>
+    <div class="last hide" id="lastBox"></div>
+  </section>
+
+  <!-- ══════════ 문항 ══════════ -->
+  <section class="card hide" id="qCard" aria-live="polite">
+    <div class="qtop"><div class="qbar" aria-hidden="true"><i id="qBar"></i></div><span class="qnum" id="qNum">1 / 20</span></div>
+    <span class="qarea" id="qArea"></span>
+    <p class="qhint" id="qHint"></p>
+    <div class="qrow" id="qRow"><div class="qill" id="qIll" aria-hidden="true"></div><p class="qtext" id="qText"></p></div>
+    <div class="opts" id="opts" role="radiogroup" aria-labelledby="qText"></div>
+    <div class="qnav"><button class="mini" id="qBack" type="button">← 이전 문항</button><button class="mini" id="qQuit" type="button">처음으로</button></div>
+  </section>
+
+  <!-- ══════════ 결과 ══════════ -->
+  <section class="card hide" id="resCard" aria-live="polite">
+    <div class="rhead"><span>🍎 아판타시아 테스트 결과</span><span id="rDate"></span></div>
+    <div class="hero" id="rHero"></div>
+    <div id="rLadder"></div>
+    <div id="rDesc"></div>
+    <div id="rNote"></div>
+    <div id="rGap"></div>
+    <div class="cmp hide" id="rCmp"></div>
+
+    <h3>장면별 선명도</h3>
+    <div class="bars" id="rBars"></div>
+    <p class="ctxn" id="rSceneT"></p>
+
+    <h3>오감 상상 — 무엇이 가장 생생할까?</h3>
+    <div class="bars" id="rSense"></div>
+    <div id="rType"></div>
+    <p class="bnote">오감 문항은 감각마다 한 문항씩이라 가볍게 참고만 해 주세요. 선명도 점수(80점)에는 넣지 않았어요.</p>
+
+    <h3>내 화면에 맞는 생활 팁</h3>
+    <div id="rTips"></div>
+
+    <div class="actions">
+      <button class="btn pri" id="saveImg" type="button">결과 그림 저장</button>
+      <button class="btn" id="copyLink" type="button">결과 링크 복사</button>
+      <button class="btn" id="copyText" type="button">결과 글 복사</button>
+    </div>
+    <div class="actions" style="margin-top:8px"><button class="mini" id="retry" type="button">다시 하기</button><button class="mini" id="again" type="button">처음으로</button></div>
+    <p class="disc">이 테스트는 머릿속 그림의 선명도를 스스로 돌아보는 재미·자기 이해용 도구이며 의학적 검사나 진단이 아니에요. 단계 구간은 연구에서 흔히 쓰는 구간을 참고했지만 문항이 달라서 연구용 검사 결과와 다를 수 있어요.</p>
+  </section>
+
+  <!-- 광고 자리 ③ 완료 카드 · 300×250 — 결과 그림을 저장한 뒤에만 본문에 펼친다(화면을 덮지 않는다) -->
+  <section class="card hide" id="doneCard" aria-live="polite">
+    <h2><span>✅ 저장 완료</span><button class="mini" id="doneX" type="button">닫기</button></h2>
+    <p class="dmsg" id="doneMsg"></p>
+    <ol class="dsteps" id="doneSteps"></ol>
+    <div class="dwarn hide" id="doneInapp">앱 안에서는 그림 저장이 안 될 수 있어요. <button type="button" id="doneGo">다른 브라우저로 열기</button></div>
+    <div id="doneAd"><span class="ad-lab">광고</span><div class="ad-slot" id="ad-done"></div></div>
+  </section>
+</main>
+
+<aside class="side">
+  <!-- 광고 자리 ② PC 옆 칸 맨 위 · 320×50 (휴대폰에서는 숨김) -->
+  <div class="ad-slot" id="ad-side"></div>
+  <section class="card" id="histCard">
+    <h2><span>지난 결과</span><button class="mini hide" id="histClear" type="button">기록 지우기</button></h2>
+    <div id="histBody"></div>
+  </section>
+  <section class="card how">
+    <h2>상상 선명도 다섯 단계</h2>
+    <ol class="sladder" id="sideLadder"></ol>
+    <h3 style="margin:16px 0 6px;font-size:13.5px">아판타시아, 다섯 가지 사실</h3>
+    <ul class="keys" id="sideKey"></ul>
+  </section>
+</aside>
+</div>
+
+<div id="info">
+<section class="card" id="guide">
+  <h2>아판타시아 뜻 — 머릿속에 그림이 안 떠오른다는 것</h2>
+  <p>눈을 감고 빨간 사과를 떠올려 보세요. 어떤 사람은 색과 윤기까지 사진처럼 보인다고 하고, 어떤 사람은 「사과를 생각하고는 있는데 아무것도 안 보인다」고 해요. 이렇게 <b>머릿속에 그림이 떠오르지 않는 것</b>을 아판타시아(aphantasia)라고 불러요. 상상을 뜻하는 그리스어 「판타시아」 앞에 「없다」는 뜻의 「아」를 붙인 말이에요.</p>
+  <p>이 이름은 2015년에 생겼어요. 영국 엑서터대학교의 애덤 제먼 교수 연구진이 평생 머릿속 그림 없이 살아온 사람들을 보고하면서 붙였어요. 사람마다 떠올리는 그림의 선명도가 크게 다르다는 사실은 그보다 훨씬 앞선 1880년에 프랜시스 골턴이 「오늘 아침 식탁을 떠올려 보라」는 설문으로 적어 두었어요.</p>
+  <p>흔히 「아판타시아 증후군」이라고 찾아보지만 <b>병 이름이 아니에요.</b> 상상하는 방식이 사람마다 다르다는 뜻에 가깝고, 누가 알려 주기 전까지 남들도 자기처럼 생각하는 줄 알고 지내는 사람이 많아요. 반대로 실제로 보는 것만큼 선명하게 떠오르는 쪽은 하이퍼판타시아라고 해요.</p>
+</section>
+
+<section class="card">
+  <h2>사과 테스트 1~5단계</h2>
+  <ol class="aprow" id="appleRow"></ol>
+  <p>인터넷에서 널리 퍼진 「사과 테스트」는 이 다섯 그림 가운데 내 머릿속과 가까운 것을 고르는 방식이에요. 1번은 아무것도 보이지 않고 사과라는 생각만 있는 상태, 5번은 진짜 사과를 보는 것처럼 선명한 상태예요.</p>
+  <p>빠르고 재미있지만 사과 하나만 보기 때문에 그날 기분이나 문장을 읽는 방식에 따라 답이 흔들려요. 그래서 이 테스트는 사람·물건·장소·풍경 <b>네 장면을 네 가지씩, 모두 16번</b> 떠올리게 한 뒤 합쳐서 알려 드려요.</p>
+</section>
+
+<section class="card">
+  <h2>20문항은 이런 장면을 물어요</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>장면</th><th>떠올려 볼 것</th></tr></thead>
+    <tbody id="infoTbl"></tbody>
+  </table></div>
+  <p>문항마다 「전혀 안 보여요」부터 「실제로 보는 것처럼 선명해요」까지 다섯 칸 가운데 하나를 골라요. 보기 옆 작은 그림은 그 칸이 어느 정도 선명도인지 보여 주는 길잡이예요.</p>
+  <h3>오감으로 나누는 상상 유형 여섯 가지</h3>
+  <ul class="keys two6" id="typeTbl"></ul>
+</section>
+
+<section class="card">
+  <h2>결과는 이렇게 계산해요</h2>
+  <ul>
+    <li><b>상상 선명도 점수</b> — 1부 16문항을 1~5점으로 매겨 더해요. 가장 낮으면 16점, 가장 높으면 80점이에요.</li>
+    <li><b>다섯 단계</b> — 16점 깜깜한 화면(아판타시아) · 17~32점 안개 낀 화면(하이포판타시아) · 33~53점 수채화 화면 · 54~74점 사진 같은 화면 · 75~80점 영화관 화면(하이퍼판타시아).</li>
+    <li><b>장면별 선명도</b> — 장면마다 4문항(4~20점)을 0~100%로 바꿔요.</li>
+    <li><b>오감 상상</b> — 2부 4문항은 점수에 넣지 않아요. 눈·귀·손·코·혀 가운데 무엇이 가장 생생한지로 상상 유형을 정해요.</li>
+  </ul>
+  <p>16점, 17~32점, 33~74점, 75~80점이라는 경계는 시각 심상 선명도 질문지(VVIQ, 16문항·80점 만점)를 쓴 연구에서 흔히 쓰는 구간을 빌려 왔어요. 9,063명 자료를 모은 2024년 국제 연구에서는 이 네 구간이 차례로 0.9%, 3.3%, 89.7%, 6.1%였어요. 다만 이 테스트의 문항은 새로 쓴 것이라 VVIQ 점수와 똑같지 않고, 보통 범위를 둘로 나눈 53점과 54점 사이 경계는 이 도구가 정했어요.</p>
+  <p>예를 들어 사람 10점, 과일 접시 14점, 우리 집 13점, 바닷가 15점이라면 합은 52점이고 🎨 수채화 화면이에요.</p>
+</section>
+
+<section class="card faq">
+  <h2>자주 묻는 질문</h2>
+  <details><summary>아판타시아 증후군은 병인가요?</summary>
+    <p>아니에요. 아판타시아는 의학 진단명이 아니고, 연구자들도 상상하는 방식의 차이로 설명해요. 다만 예전에는 잘 보이던 그림이 사고나 병을 겪은 뒤 갑자기 떠오르지 않게 됐다면 그건 다른 이야기라 병원에서 상의해 보세요.</p></details>
+  <details><summary>눈을 감으면 까맣기만 한데, 그럼 아판타시아인가요?</summary>
+    <p>꼭 그렇지는 않아요. 눈을 감았을 때 눈꺼풀 안쪽이 까만 건 누구나 같아요. 그림이 잘 떠오르는 사람들도 눈앞에 실제로 보인다기보다 「마음속 어딘가」에 장면이 떠오른다고 말하는 경우가 많아요. 그런 느낌조차 전혀 없고 생각만 있다면 아판타시아 쪽에 가까워요.</p></details>
+  <details><summary>아판타시아면 꿈도 안 꾸나요?</summary>
+    <p>꿈에서는 장면이 보인다는 사람이 많아요. 일부러 떠올리는 것과 저절로 떠오르는 것은 다를 수 있기 때문이에요. 꿈도 그림 없이 줄거리만 남는다는 사람도 있어서 사람마다 달라요.</p></details>
+  <details><summary>연습하면 그림이 보이게 되나요?</summary>
+    <p>병이 아니라서 치료할 대상이 아니에요. 연습으로 달라졌다는 경험담은 있지만 연구로 확인된 방법은 아직 없어요. 그림이 없어도 말·사실·순서로 기억하고 일하고 창작하는 사람이 많으니, 억지로 바꾸려 애쓰지 않아도 돼요.</p></details>
+  <details><summary>VVIQ 검사와 같은 건가요?</summary>
+    <p>달라요. VVIQ는 1973년 영국 심리학자 데이비드 마크스가 만든 질문지로, 지금도 아판타시아 연구에서 가장 널리 쓰여요. 이 테스트는 16문항·5점 척도라는 틀만 같고 문항은 새로 썼어요. 그래서 논문에 나오는 점수와 그대로 견줄 수는 없어요.</p></details>
+  <details><summary>아판타시아 기준 점수가 글마다 다른 이유는요?</summary>
+    <p>연구마다 기준이 달라서예요. 가장 낮은 16점만 아판타시아로 보는 연구도 있고, 23점 이하나 32점 이하까지 넓게 보는 연구도 있어요. 이 테스트는 16점을 아판타시아, 17~32점을 하이포판타시아로 나눴어요.</p></details>
+  <details><summary>점수가 높을수록 좋은 건가요?</summary>
+    <p>좋고 나쁨이 아니에요. 그림이 선명하면 미리 그려 보는 일에 편하고, 그림이 없으면 말과 사실로 정리하는 데 익숙해요. 서로 방식이 다를 뿐이에요.</p></details>
+  <details><summary>답한 내용이 어디로 보내지나요?</summary>
+    <p>아니요. 계산은 모두 이 기기 안에서 하고, 지난 결과도 이 브라우저에만 남아요. 결과 링크를 직접 보낼 때만 장면별 합계 네 개와 감각 값 네 개가 주소에 담겨요. 문항마다 무엇을 골랐는지는 들어가지 않아요.</p></details>
+</section>
+
+<section class="card">
+  <h2>같이 보면 좋은 도구</h2>
+  <div class="rel"><a href="https://hwj-hub.github.io/psych_test_collection/" target="_blank" rel="noopener">심리테스트 모음</a><a href="https://hwj-hub.github.io/dream_interpretation/" target="_blank" rel="noopener">꿈해몽 풀이</a><a href="https://hwj-hub.github.io/voice_type_test/" target="_blank" rel="noopener">목소리 유형 테스트</a><a href="https://hwj-hub.github.io/hsp_test/" target="_blank" rel="noopener">HSP 테스트</a><a href="https://hwj-hub.github.io/mental_age_test/" target="_blank" rel="noopener">정신연령 테스트</a><a href="https://hwj-hub.github.io/iq_test/" target="_blank" rel="noopener">IQ 테스트</a></div>
+</section>
+</div>
+
+<footer>아판타시아 테스트 · 무료 · 회원가입 없음 · 답은 서버로 보내지 않습니다<br>재미와 자기 이해용 테스트이며 의학적 진단이 아닙니다.</footer>
+</div>
+
+<!-- 앱 안(네이버·카카오톡 등) 안내 창 -->
+<div class="iamodal" id="iaModal" role="dialog" aria-modal="true" aria-labelledby="iaTitle">
+  <div class="iasheet">
+    <div class="iaic">📱</div>
+    <h2 id="iaTitle">앱 안에서는 그림 저장이 안 될 수 있습니다</h2>
+    <p class="iap" id="iaDesc"></p>
+    <ol class="iasteps" id="iaSteps"></ol>
+    <button class="iabtn" id="iaGo2" type="button">크롬에서 열기</button>
+    <p class="iafine"><button type="button" id="iaStay">그냥 볼게요</button></p>
+  </div>
+</div>
+<!-- 광고 자리 ④ 하단 오버형 · 320×50 — 아래쪽 안내 글을 읽는 구간에서만 올라오고, 문항·결과를 보는 중에는 내려가 있습니다. -->
+<div id="anchor"><span class="amk">광고</span><div class="ad-slot" id="ad-anchor"></div>
+  <button class="axl" id="anchorX" type="button" aria-label="광고 닫기">✕</button></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+"use strict";
+/* ════════════════════════════════════════════════════════════
+   아판타시아 테스트 — 라이브러리 없이 순수 JS, 서버 없음
+   네 장면(사람·과일 접시·우리 집·바닷가) 16문항 → 상상 선명도 16~80점 · 다섯 단계(아판타시아~하이퍼판타시아)
+   오감 4문항 → 상상 유형 여섯 · 사과 한 알 테스트 · 결과 그림 PNG · 결과 링크(#r=) · 지난 결과(localStorage)
+   ════════════════════════════════════════════════════════════ */
+const $ = id => document.getElementById(id);
+const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+const esc = s => String(s).replace(/[&<>"']/g, c => ESC[c]);
+let toastT = 0;
+function toast(msg, ms) {
+  const t = $('toast'); t.textContent = msg; t.classList.add('show');
+  clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), ms || 2600);
+}
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+function copyText(text, okMsg) {
+  const done = () => toast(okMsg || '복사했어요.');
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, () => fallbackCopy(text, done)); return; }
+  } catch (e) { /* 아래로 */ }
+  fallbackCopy(text, done);
+}
+const canvasBlob = (cv, type, q) => new Promise((res, rej) => cv.toBlob(b => b ? res(b) : rej(new Error('toBlob')), type || 'image/png', q));
+function download(blob, name) {
+  if (IA.on) { downloadInApp(blob, name); return; }
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = name; a.rel = 'noopener';
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 4000);
+}
+function store(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem('aphantasia_test.' + k) || 'null'); localStorage.setItem('aphantasia_test.' + k, JSON.stringify(v)); } catch (e) { return null; } }
+
+const baseUrl = () => location.href.split('#')[0].split('?')[0];
+function ymd(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+
+/* ════════════════════════════════════════════════════════════
+   자료 — 문항 20개(1부 네 장면 × 4 = 16 · 2부 오감 4), 다섯 단계, 상상 유형 여섯
+   문항마다 그림 하나(il). 보기 다섯 칸의 그림은 그 문항 그림을 선명도 다섯 단계로 바꿔 그린다.
+   그림은 윈도에서 빈 네모가 되지 않는 이모지만 쓴다(FE0F 가 붙어야 하는 것·유니코드 14 이상 제외)
+   ════════════════════════════════════════════════════════════ */
+const SCENE_ORDER = ['pe', 'ob', 'pl', 'na'];
+const SCENES = {
+  pe: { n: '사람', long: '가까운 사람', e: '🧑', c: '#db2777', cue: '자주 보는 가까운 사람 한 명을 떠올려 보세요.', t: '사람의 표정과 몸짓을 눈여겨보는 편일 수 있어요.' },
+  ob: { n: '과일 접시', long: '식탁 위 과일 접시', e: '🍎', c: '#dc2626', cue: '식탁 위에 놓인 과일 접시를 떠올려 보세요.', t: '색과 윤기 같은 물건의 겉모습을 잘 담아 두는 편일 수 있어요.' },
+  pl: { n: '우리 집', long: '우리 집 현관', e: '🏠', c: '#d97706', cue: '지금 사는 집 현관문 앞에 서 있다고 떠올려 보세요.', t: '공간과 물건이 놓인 자리를 잘 담아 두는 편일 수 있어요.' },
+  na: { n: '바닷가', long: '여름 바닷가', e: '🌊', c: '#0284c7', cue: '여름 바닷가 모래밭에 서 있다고 떠올려 보세요.', t: '넓은 풍경과 움직임을 잘 담아 두는 편일 수 있어요.' }
+};
+const SENSE_ORDER = ['au', 'to', 'sm', 'ta'];          /* 2부 문항 차례 */
+const SENSE_ALL = ['vi', 'au', 'to', 'sm', 'ta'];       /* 막대 차례 — 눈은 1부 16문항에서 나온다 */
+const SENSES = {
+  vi: { n: '눈 · 그림', e: '👀', c: '#7c3aed' },
+  au: { n: '귀 · 소리', e: '👂', c: '#2563eb' },
+  to: { n: '손 · 촉감', e: '✋', c: '#ea580c' },
+  sm: { n: '코 · 냄새', e: '👃', c: '#16a34a' },
+  ta: { n: '혀 · 맛', e: '👅', c: '#ca8a04' }
+};
+/* [갈래, 질문, 질문 그림] */
+const QS = [
+  ['pe', '그 사람의 얼굴 — 눈매와 입 모양', '🙂'],
+  ['pe', '그 사람이 크게 웃는 순간의 표정', '😄'],
+  ['pe', '그 사람의 머리 모양과 머리카락 색', '💇'],
+  ['pe', '그 사람이 손을 흔들며 인사하는 모습', '👋'],
+  ['ob', '빨간 사과의 색과 반짝이는 윤기', '🍎'],
+  ['ob', '노란 바나나의 휘어진 모양과 껍질의 갈색 점', '🍌'],
+  ['ob', '포도 한 송이에 알알이 맺힌 물방울', '🍇'],
+  ['ob', '귤 껍질을 벗겼을 때 드러나는 속 알맹이', '🍊'],
+  ['pl', '현관문의 색과 손잡이 모양', '🚪'],
+  ['pl', '문을 열면 놓여 있는 신발들', '👟'],
+  ['pl', '창문으로 들어와 바닥에 비치는 햇빛', '🌞'],
+  ['pl', '식탁이나 책상 위에 놓인 컵과 물건들', '☕'],
+  ['na', '멀리 보이는 수평선과 바다의 색', '🌊'],
+  ['na', '발밑으로 밀려왔다 빠져나가는 파도', '🐚'],
+  ['na', '하늘에 천천히 떠가는 구름의 모양', '⛅'],
+  ['na', '해가 지면서 하늘 색이 바뀌는 모습', '🌅'],
+  ['au', '전화기 너머로 들리는 가까운 사람의 목소리', '📞'],
+  ['to', '차가운 얼음을 손에 꼭 쥐었을 때의 느낌', '🧊'],
+  ['sm', '갓 구운 빵에서 나는 고소한 냄새', '🍞'],
+  ['ta', '레몬 한 조각을 깨물었을 때의 신맛', '🍋']
+].map(a => ({ g: a[0], q: a[1], il: a[2] }));
+const N_A = 16, N_Q = QS.length;
+/* 보기 다섯 칸 — [큰 글, 작은 글]. 고른 차례(0~4)에 1 을 더한 값이 점수 */
+const OPT_V = [['전혀 안 보여요', '그 대상을 「생각」만 해요'], ['어렴풋하고 흐릿해요', '윤곽이 잠깐 스치는 정도'], ['어느 정도 보여요', '색과 모양이 대강 떠올라요'],
+  ['꽤 선명해요', '세부까지 제법 보여요'], ['실제로 보는 것처럼 선명해요', '눈앞에 있는 듯해요']];
+const OPT_S = [['전혀 안 느껴져요', '그렇다는 사실만 알아요'], ['어렴풋해요', '느낌이 잠깐 스치는 정도'], ['어느 정도 느껴져요', '대강 떠올라요'],
+  ['꽤 생생해요', '제법 또렷하게 느껴져요'], ['실제처럼 생생해요', '지금 겪는 듯해요']];
+
+/* 다섯 단계 — 16 · 17~32 · 33~74 · 75~80 은 시각 심상 선명도 질문지(VVIQ, 16~80점)를 쓴 연구들이 흔히 쓰는 구간.
+   비율은 Wright 외(2024, Frontiers in Psychology, 9,063명) — 0.9 · 3.3 · 89.7 · 6.1%. 보통 범위를 둘로 나눈 53/54 는 이 도구가 정했다 */
+const STAGES = [
+  { k: 'none', min: 16, max: 16, e: '🌑', n: '깜깜한 화면', term: '아판타시아', c: '#475569', soft: '#eef2f6', v: 0,
+    per: '9,063명을 모은 2024년 국제 연구에서 이 구간은 100명 중 1명쯤(0.9%)이었어요.',
+    d: '눈을 감고 떠올려도 그림이 전혀 보이지 않고, 그 대상을 「알고 있다」는 느낌만 있어요. 연구에서 말하는 아판타시아(16점)에 해당해요. 병이 아니라 생각하는 방식이 다른 것이라, 그림 대신 말·사실·순서로 기억하고 상상해요.',
+    tips: ['기억하고 싶은 장면은 사진과 짧은 메모로 남겨 두세요. 그림 대신 기록이 앨범 노릇을 해 줘요.',
+      '길이나 물건 자리는 「편의점에서 왼쪽, 세 번째 문」처럼 말로 된 순서로 외우면 편해요.',
+      '「상상해 보세요」라는 말이 막막하면 「설명해 보세요」로 바꿔 생각해도 충분해요.'] },
+  { k: 'dim', min: 17, max: 32, e: '🌁', n: '안개 낀 화면', term: '하이포판타시아', c: '#0e7490', soft: '#e6f6f9', v: 0.25,
+    per: '2024년 국제 연구에서 이 구간은 100명 중 3명쯤(3.3%)이었어요.',
+    d: '떠올리면 무언가 스치긴 하는데 흐릿하고 금방 사라져요. 윤곽이나 느낌 정도만 잡히는 편이에요. 연구에서는 이 구간을 하이포판타시아(그림이 희미한 쪽)라고 불러요.',
+    tips: ['한 번에 장면 전체를 보려 하지 말고 색 하나, 모양 하나씩 차례로 불러 보세요.',
+      '설명이나 길 안내는 그림보다 목록과 순서로 정리하면 덜 헷갈려요.',
+      '소설을 읽을 때 장면이 안 그려져도 괜찮아요. 줄거리와 대사 위주로 즐기는 사람도 많아요.'] },
+  { k: 'soft', min: 33, max: 53, e: '🎨', n: '수채화 화면', term: '보통 범위 · 은은한 편', c: '#2563eb', soft: '#e8f0fe', v: 0.5,
+    per: '보통 범위(33~74점) 전체가 2024년 국제 연구에서 100명 중 90명쯤(89.7%)이었어요.',
+    d: '색과 모양이 대강 떠오르지만 세부는 물에 번진 듯 은은해요. 가장 많은 사람이 속한 보통 범위(33~74점)의 아래쪽이에요. 익숙한 것은 또렷하고 낯선 것은 흐릿한 식으로 장면마다 차이가 나기 쉬워요.',
+    tips: ['위 장면별 막대에서 잘 떠오르는 장면과 안 떠오르는 장면을 견줘 보세요. 내가 평소 무엇을 눈여겨보는지 보여요.',
+      '외울 것이 있을 때 그림 한 장면에 말 한 줄을 붙여 두면 한쪽이 흐려져도 다른 쪽이 남아요.',
+      '세부가 필요할 때는 「무슨 색이지? 어디에 있지?」 하고 스스로 물으면 그림이 조금씩 채워져요.'] },
+  { k: 'clear', min: 54, max: 74, e: '📷', n: '사진 같은 화면', term: '보통 범위 · 선명한 편', c: '#7c3aed', soft: '#f1eafe', v: 0.78,
+    per: '보통 범위(33~74점) 전체가 2024년 국제 연구에서 100명 중 90명쯤(89.7%)이었어요.',
+    d: '색·모양·세부까지 제법 또렷하게 떠올라요. 보통 범위(33~74점)의 위쪽으로, 머릿속에서 장면을 돌려 보거나 바꿔 보는 일이 자연스러운 편이에요.',
+    tips: ['가구 배치나 옷 조합처럼 미리 그려 보는 일에 잘 맞아요. 머릿속에서 먼저 놓아 보세요.',
+      '외울 것을 익숙한 길 위에 하나씩 놓아 두는 방법(장소 기억법)을 써 보세요.',
+      '걱정되는 장면도 또렷하게 그려지기 쉬워요. 자기 전에는 편안한 장면을 골라 떠올려 보세요.'] },
+  { k: 'vivid', min: 75, max: 80, e: '🎬', n: '영화관 화면', term: '하이퍼판타시아', c: '#be185d', soft: '#fdebf3', v: 1,
+    per: '2024년 국제 연구에서 이 구간은 100명 중 6명쯤(6.1%)이었어요.',
+    d: '떠올린 장면이 실제로 보는 것만큼 선명해요. 연구에서 하이퍼판타시아(75~80점)라고 부르는 구간이에요. 책을 읽으면 영화처럼 장면이 펼쳐지고, 기억도 그림째로 떠오르는 편이에요.',
+    tips: ['선명한 상상은 글·그림·기획에서 큰 힘이 돼요. 떠오른 장면을 바로 스케치나 메모로 옮겨 보세요.',
+      '무서운 영상이나 속상했던 장면이 오래 남을 수 있어요. 자기 전에는 자극적인 것을 피해 보세요.',
+      '다른 사람은 같은 설명을 듣고도 이만큼 보지 못할 수 있어요. 말로 한 번 더 풀어 주면 오해가 줄어요.'] }
+];
+const stageOf = sum => STAGES.find(s => sum <= s.max) || STAGES[4];
+const rangeOf = s => s.min === s.max ? s.min + '점' : s.min + '~' + s.max + '점';
+
+/* 상상 유형 — 다섯 감각 가운데 무엇이 가장 생생한가 */
+const TYPES = {
+  word: { k: 'word', e: '📝', n: '메모장형', s: '그림보다 말과 사실로 떠올려요',
+    d: '장면을 그림으로 보는 대신 「빨갛고 둥근 과일」처럼 말과 사실로 기억해요. 다섯 감각이 모두 조용한 편이라 생각이 글자와 개념으로 정리돼요.' },
+  pic: { k: 'pic', e: '🎥', n: '영사기형', s: '눈으로 본 그림이 먼저 떠올라요',
+    d: '다섯 감각 가운데 눈으로 본 장면이 가장 또렷하게 떠올라요. 기억도 사진이나 영상처럼 꺼내 보는 편이에요.' },
+  snd: { k: 'snd', e: '🎧', n: '라디오형', s: '목소리와 소리가 먼저 떠올라요',
+    d: '그림보다 목소리·음악·말투가 더 생생하게 떠올라요. 사람을 얼굴보다 목소리로 기억하기 쉬워요.' },
+  feel: { k: 'feel', e: '🤲', n: '손끝형', s: '닿는 느낌이 먼저 떠올라요',
+    d: '차갑다·부드럽다 같은 닿는 느낌이 가장 생생해요. 물건을 떠올릴 때 생김새보다 쥐었을 때의 감각이 먼저 와요.' },
+  taste: { k: 'taste', e: '👃', n: '미식가형', s: '냄새와 맛이 먼저 떠올라요',
+    d: '냄새와 맛이 다른 감각보다 생생하게 떠올라요. 음식 이름만 들어도 향과 맛이 따라오는 편이에요.' },
+  all: { k: 'all', e: '🌈', n: '극장형', s: '다섯 감각이 한꺼번에 켜져요',
+    d: '그림·소리·촉감·냄새·맛이 모두 생생하게 떠올라요. 장면 하나를 떠올리면 그 자리의 공기까지 함께 따라와요.' }
+};
+const TYPE_ORDER = ['word', 'pic', 'snd', 'feel', 'taste', 'all'];
+
+/* 시작 카드 — 사과 한 알 테스트 다섯 칸 */
+const APPLE5 = [['1', '안 보여요'], ['2', '흐릿한 윤곽'], ['3', '뿌연 사과'], ['4', '꽤 선명'], ['5', '진짜처럼']];
+const APPLE_SAY = [
+  '사과 <b>1번</b>이라면 🌑 깜깜한 화면(아판타시아) 쪽일 수 있어요.',
+  '사과 <b>2번</b>이라면 🌁 안개 낀 화면 쪽일 수 있어요.',
+  '사과 <b>3번</b>이라면 🎨 수채화 화면 쪽일 수 있어요. 가장 흔한 답이에요.',
+  '사과 <b>4번</b>이라면 📷 사진 같은 화면 쪽일 수 있어요.',
+  '사과 <b>5번</b>이라면 🎬 영화관 화면(하이퍼판타시아) 쪽일 수 있어요.'
+];
+/* 옆 칸 — 아판타시아 다섯 가지 사실 */
+const KEY_FACTS = [
+  ['🧠', '병이 아니에요', '상상하는 방식이 다를 뿐이에요'],
+  ['👥', '100명 중 1명쯤', '희미한 사람까지 합치면 4명쯤'],
+  ['📅', '2015년에 붙은 이름', '영국 엑서터대 연구진이 이름 지었어요'],
+  ['💭', '꿈은 다를 수 있어요', '꿈에서는 장면이 보인다는 사람도 많아요'],
+  ['🎬', '반대쪽은 하이퍼판타시아', '실제처럼 선명한 사람, 100명 중 6명쯤']
+];
+
+/* ════════════════════════════════════════════════════════════
+   테스트 진행 · 채점 · 결과 화면
+   답은 20문항 모두 0~4(고른 보기 차례) — 점수는 여기에 1 을 더한 1~5
+   ════════════════════════════════════════════════════════════ */
+const S = { i: 0, ans: [], res: null, busy: false, friend: null };
+
+/* ── 채점 ── 네 장면 합계(각 4~20)와 네 감각 값(각 1~5)만 있으면 나머지는 모두 계산된다
+   받은 링크(#r=)와 지난 결과도 이 길로 온다 */
+function sumsOf(ans) {
+  const a = { pe: 0, ob: 0, pl: 0, na: 0 }, c = {};
+  ans.forEach((v, i) => { if (i < N_A) a[QS[i].g] += v + 1; else c[QS[i].g] = v + 1; });
+  return { a: SCENE_ORDER.map(k => a[k]), c: SENSE_ORDER.map(k => c[k]) };
+}
+function typeOf(sum, c) {
+  const V = sum / 16, mx = Math.max.apply(null, c), mn = Math.min.apply(null, c);
+  if (V <= 1.5 && mx <= 2) return TYPES.word;
+  if (V >= 4 && mn >= 4) return TYPES.all;
+  /* 가장 생생한 감각. 같으면 눈 → 귀 → 손 → 코·혀 차례 */
+  const cand = [['pic', V], ['snd', c[0]], ['feel', c[1]], ['taste', (c[2] + c[3]) / 2]];
+  let best = cand[0];
+  cand.forEach(x => { if (x[1] > best[1]) best = x; });
+  return TYPES[best[0]];
+}
+function makeRes(a, c) {
+  const sum = a.reduce((x, y) => x + y, 0), scene = {}, sense = {};
+  SCENE_ORDER.forEach((k, i) => { scene[k] = Math.round((a[i] - 4) / 16 * 100); });
+  const p = Math.round((sum - 16) / 64 * 100);
+  sense.vi = p;
+  SENSE_ORDER.forEach((k, i) => { sense[k] = (c[i] - 1) * 25; });
+  const ord = SCENE_ORDER.map((k, i) => [k, a[i], i]).sort((x, y) => y[1] - x[1] || x[2] - y[2]);
+  return { a: a.slice(), c: c.slice(), sum, p, v: (sum - 16) / 64, st: stageOf(sum), scene, sense,
+           even: ord[0][1] - ord[3][1] <= 1, top: ord[0][0], low: ord[3][0], type: typeOf(sum, c) };
+}
+
+/* ── 시작 카드 ── 사과 한 알 테스트(다섯 그림 중 고르기)와 시작 단추 */
+function initStart() {
+  $('startBtn').addEventListener('click', startTest);
+  $('appleG').innerHTML = APPLE5.map((a, i) => '<button type="button" class="ap" role="radio" aria-checked="false" data-v="' + i + '">' + appleTile(APPLE_V[i]) +
+    '<b>' + a[0] + '</b><small>' + a[1] + '</small></button>').join('');
+  $('appleG').addEventListener('click', e => {
+    const b = e.target.closest('.ap'); if (!b) return;
+    const v = +b.dataset.v;
+    $('appleG').querySelectorAll('.ap').forEach(x => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-checked', on); });
+    $('appleSay').innerHTML = APPLE_SAY[v] + ' 다만 사과 하나만으로는 흔들리기 쉬워요. 아래 단추로 <b>네 장면 16문항</b>을 떠올려 보면 80점 만점 점수로 알려 드려요.';
+    $('appleSay').classList.remove('hide');
+  });
+  showLast();
+}
+function showLast() {
+  const h = hist(), box = $('lastBox');
+  if (!h.length) { box.classList.add('hide'); return; }
+  const r = h[h.length - 1], res = makeRes(r.a, r.c);
+  box.innerHTML = '지난번(' + fmtD(r.d) + ') 상상 선명도 <b>' + res.sum + '점</b> · ' + res.st.e + ' ' + res.st.n +
+    '. <button type="button" id="lastSee">지난 결과 보기</button>';
+  box.classList.remove('hide');
+  $('lastSee').addEventListener('click', () => showResult(res, { date: r.d, saved: true }));
+}
+
+/* ── 문항 ── */
+function startTest() {
+  S.i = 0; S.ans = new Array(N_Q); S.res = null;
+  showOnly('q');
+  renderQ();
+  window.scrollTo(0, 0);
+}
+function renderQ() {
+  const cur = S.ans[S.i], Q = QS[S.i], first = S.i < N_A, A = first ? SCENES[Q.g] : SENSES[Q.g];
+  $('qNum').textContent = (S.i + 1) + ' / ' + N_Q;
+  $('qBar').style.width = (S.i / N_Q * 100) + '%';
+  $('qArea').textContent = first ? '1부 · 장면 ' + (SCENE_ORDER.indexOf(Q.g) + 1) + ' · ' + A.e + ' ' + A.long : '2부 · ' + A.e + ' ' + A.n;
+  $('qArea').className = 'qarea g-' + Q.g;
+  $('qHint').innerHTML = first ? esc(A.cue) + ' <b>눈을 감고 3초</b> 떠올린 뒤 골라 주세요.' : '이번에는 눈이 아닌 다른 감각이에요. <b>머릿속으로</b> 얼마나 생생하게 느껴지나요?';
+  $('qText').textContent = Q.q;
+  const box = $('qIll');
+  box.className = 'qill p-' + Q.g;
+  box.innerHTML = '<span class="m">' + Q.il + '</span><span class="b">' + A.e + '</span>';
+  box.style.animation = 'none'; void box.offsetWidth; box.style.animation = '';
+  const opts = first ? OPT_V : OPT_S;
+  $('opts').innerHTML = opts.map((o, v) => '<button class="opt" type="button" role="radio" aria-checked="' + (cur === v) + '" data-v="' + v + '">' +
+    optTile(Q.il, v) + '<span class="ot">' + esc(o[0]) + '<small>' + esc(o[1]) + '</small></span>' +
+    '<span class="k" aria-hidden="true">' + (v + 1) + '</span></button>').join('');
+  $('opts').querySelectorAll('.opt').forEach(b => { if (b.getAttribute('aria-checked') === 'true') b.classList.add('on'); });
+  $('qBack').disabled = S.i === 0;
+  $('qBack').style.visibility = S.i === 0 ? 'hidden' : 'visible';
+}
+function answer(v) {
+  v = +v;
+  if (S.busy || !(v >= 0 && v < 5)) return;
+  S.ans[S.i] = v;
+  document.querySelectorAll('#opts .opt').forEach(b => { const on = +b.dataset.v === v; b.classList.toggle('on', on); b.setAttribute('aria-checked', on); });
+  S.busy = true;
+  /* 고른 칸이 잠깐 보이게 한 뒤 넘긴다 */
+  setTimeout(() => {
+    S.busy = false;
+    if (S.i < N_Q - 1) { S.i++; renderQ(); keepQ('qCard'); }
+    else finish();
+  }, window.__fast ? 0 : 220);
+}
+/* 휴대폰에서 문항 카드가 화면 위로 밀려 있으면 다시 맞춘다 */
+function keepQ(id) {
+  const r = $(id).getBoundingClientRect();
+  if (r.top < 0 || r.top > window.innerHeight * 0.4) $(id).scrollIntoView({ block: 'start' });
+}
+function initQ() {
+  $('opts').addEventListener('click', e => { const b = e.target.closest('.opt'); if (b) answer(b.dataset.v); });
+  $('qBack').addEventListener('click', () => { if (S.i > 0 && !S.busy) { S.i--; renderQ(); } });
+  $('qQuit').addEventListener('click', () => { if (S.busy) return; if (S.ans.some(v => v !== undefined) && !confirm('지금까지 고른 답이 지워집니다. 처음으로 갈까요?')) return; showOnly('start'); });
+  document.addEventListener('keydown', e => {
+    if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
+    if (e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+    if ($('qCard').classList.contains('hide')) return;
+    const k = /^[1-5]$/.test(e.key) ? +e.key : 0;
+    if (k) { e.preventDefault(); answer(k - 1); }
+    else if (e.key === 'Backspace' && S.i > 0 && !S.busy) { e.preventDefault(); S.i--; renderQ(); }
+  });
+}
+function finish() {
+  const miss = S.ans.findIndex(v => v === undefined);
+  if (miss >= 0) { S.i = miss; showOnly('q'); renderQ(); return; }
+  const d = ymd(new Date()), s = sumsOf(S.ans), res = makeRes(s.a, s.c);
+  const h = hist(), prev = h[h.length - 1] || null;
+  addHist({ d, a: s.a, c: s.c });
+  showResult(res, { date: d, prev });
+}
+
+/* ── 결과 ── */
+function fmtD(s) { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ''); return m ? (+m[1]) + '. ' + (+m[2]) + '. ' + (+m[3]) + '.' : ''; }
+function heroHTML(res, who) {
+  const T = res.st;
+  return '<div class="hart">' + mindArt(res.v, T.c) + '</div>' +
+    '<div class="htx"><small>' + esc(who) + '</small><span class="hp" style="color:' + T.c + '"><b>' + res.sum + '</b>점<em>/ 80점</em></span>' +
+    '<span class="badge" style="background:' + T.c + '">' + T.e + ' ' + T.n + '</span><span class="term">' + esc(T.term) + '</span></div>';
+}
+function ladderHTML(res) {
+  return '<ol class="ladder" aria-label="다섯 단계 중 내 단계">' + STAGES.map(s =>
+    '<li class="' + (s.k === res.st.k ? 'on' : '') + '"' + (s.k === res.st.k ? ' aria-current="true"' : '') + ' style="--sc:' + s.c + '"><i aria-hidden="true">' + s.e + '</i><span>' + s.n + '</span><small>' + rangeOf(s) + '</small></li>').join('') + '</ol>';
+}
+function barHTML(o, v, tag) {
+  return '<div class="bar" style="--bc:' + o.c + '"><div class="bt"><span class="bl"><i class="be" aria-hidden="true">' + o.e + '</i>' + o.n +
+    (tag ? ' <em class="tb">' + tag + '</em>' : '') + '</span><span><b>' + v + '</b>%</span></div>' +
+    '<div class="tr"><i data-w="' + v + '"></i></div></div>';
+}
+const sceneBars = res => SCENE_ORDER.map(k => barHTML(SCENES[k], res.scene[k], !res.even && res.scene[k] === res.scene[res.top] ? '가장 선명' : '')).join('');
+function senseBars(res) {
+  const mx = Math.max.apply(null, SENSE_ALL.map(k => res.sense[k])), n = SENSE_ALL.filter(k => res.sense[k] === mx).length;
+  return SENSE_ALL.map(k => barHTML(SENSES[k], res.sense[k], mx > 0 && n < 3 && res.sense[k] === mx ? '가장 생생' : '')).join('');
+}
+function sceneText(res) {
+  if (res.sum === 16) return '네 장면 모두 그림이 떠오르지 않았어요. 무엇을 떠올리든 똑같이 보이지 않는다면 아판타시아에서 흔히 말하는 모습이에요.';
+  if (res.even) return '네 장면이 거의 고르게 떠올라요. 무엇을 떠올리든 선명도가 비슷한 편이에요.';
+  return '<b>' + SCENES[res.top].n + '</b> 장면이 가장 선명하고 <b>' + SCENES[res.low].n + '</b> 장면이 가장 흐릿해요. ' + SCENES[res.top].t;
+}
+function typeHTML(res) {
+  const T = res.type;
+  return '<div class="type"><div class="te" aria-hidden="true">' + T.e + '</div><div><h3>' + T.n + '</h3><p class="ts">' + T.s + '</p></div></div>' +
+    '<p class="lsum">' + esc(T.d) + '</p>';
+}
+function noteHTML(res) {
+  if (res.st.k === 'none' || res.st.k === 'dim') return '<div class="help soft"><b>🧠 병이 아니에요.</b> 아판타시아는 의학 진단명이 아니라 상상하는 방식의 차이예요. 다만 예전에는 잘 보이던 그림이 사고나 병을 겪은 뒤 갑자기 떠오르지 않게 됐다면 병원에서 한번 이야기해 보세요.</div>';
+  return '';
+}
+function friendHTML(res, fr) {
+  if (!fr) return '';
+  const d = res.sum - fr.sum;
+  return '<div class="vs"><div class="vp"><small>친구</small>' + mindArt(fr.v, fr.st.c) + '<b>' + fr.sum + '점</b><span>' + fr.st.e + ' ' + fr.st.n + '</span></div><span class="vx">VS</span>' +
+    '<div class="vp me"><small>나</small>' + mindArt(res.v, res.st.c) + '<b>' + res.sum + '점</b><span>' + res.st.e + ' ' + res.st.n + '</span></div>' +
+    '<p class="vl">' + (d === 0 ? '두 사람 머릿속 화면이 똑같이 선명해요!' : d > 0 ? '내 화면이 ' + d + '점 더 선명해요. 같은 말을 듣고도 서로 다른 그림을 보고 있을 수 있어요.' : '친구 화면이 ' + (-d) + '점 더 선명해요. 같은 말을 듣고도 서로 다른 그림을 보고 있을 수 있어요.') + '</p></div>';
+}
+const fillBars = html => html.replace(/<i data-w="(\d+)"><\/i>/g, (m, w) => '<i style="width:' + Math.max(2, +w) + '%"></i>');
+function showResult(res, opt) {
+  opt = opt || {};
+  S.res = res; S.resDate = opt.date || ymd(new Date());
+  showOnly('res');
+  const c = $('resCard'), T = res.st;
+  c.style.setProperty('--agc', T.c);
+  $('rDate').textContent = fmtD(S.resDate);
+  $('rHero').innerHTML = heroHTML(res, '나의 상상 선명도');
+  $('rLadder').innerHTML = ladderHTML(res);
+  $('rDesc').innerHTML = '<p class="lsum">' + esc(T.d) + '</p><p class="ctxn">👥 ' + esc(T.per) + ' 이 도구의 문항은 연구용 질문지와 달라서 참고로만 봐 주세요.</p>';
+  $('rNote').innerHTML = noteHTML(res);
+  $('rGap').innerHTML = friendHTML(res, S.friend);
+  $('rBars').innerHTML = sceneBars(res);
+  $('rSceneT').innerHTML = sceneText(res);
+  $('rSense').innerHTML = senseBars(res);
+  $('rType').innerHTML = typeHTML(res);
+  $('rTips').innerHTML = '<ol class="tips">' + T.tips.map(t => '<li>' + esc(t) + '</li>').join('') + '</ol>';
+  /* 지난번과 비교 — 상상 선명도는 쉽게 바뀌지 않는 특성이라 작은 차이는 그날 컨디션으로 본다 */
+  const cmp = $('rCmp'), p = opt.prev;
+  if (p && !opt.saved) {
+    const pr = makeRes(p.a, p.c), dd = res.sum - pr.sum, ad = Math.abs(dd);
+    cmp.innerHTML = '지난번(' + fmtD(p.d) + ') ' + pr.sum + '점 → 오늘 ' + res.sum + '점 · ' +
+      (dd === 0 ? '그대로예요.' : ad <= 4 ? '거의 같아요. 상상 선명도는 쉽게 바뀌지 않는 편이라 ' + ad + '점 차이는 그날 컨디션으로 봐도 돼요.'
+        : ad + '점 달라졌어요. 문항을 읽고 떠올린 시간이 달랐을 수 있어요. 천천히 한 쪽이 더 가까운 결과예요.');
+    cmp.classList.remove('hide');
+  } else cmp.classList.add('hide');
+  /* 막대는 다음 틀에서 채워야 움직임이 보인다 */
+  c.querySelectorAll('.tr i').forEach(i => { i.style.width = '0'; });
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    c.querySelectorAll('.tr i').forEach(i => { i.style.width = Math.max(2, +i.dataset.w) + '%'; });
+  }));
+  renderHist();
+  window.scrollTo(0, 0);
+  AD.sync();
+}
+
+/* ── 공유 ── 링크에는 문항별 답이 아니라 장면 합계 넷과 감각 값 넷만 싣는다
+   메신저가 뒤에 붙이는 ?fbclid=·마침표가 있어도 열리게 끝은 $ 대신 (?![0-9]) */
+function resultHash(res) { return '#r=' + res.a.join('.') + '-' + res.c.join(''); }
+function parseHash(h) {
+  const m = /^#r=(\d{1,2})\.(\d{1,2})\.(\d{1,2})\.(\d{1,2})-([1-5]{4})(?![0-9])/.exec(h || '');
+  if (!m) return null;
+  const a = [1, 2, 3, 4].map(i => +m[i]);
+  if (a.some(v => v < 4 || v > 20)) return null;
+  return makeRes(a, m[5].split('').map(Number));
+}
+function resultText(res) {
+  return '🍎 아판타시아 테스트 결과\n' +
+    '내 상상 선명도 ' + res.sum + '점(80점 만점) · ' + res.st.e + ' ' + res.st.n + ' — ' + res.st.term + '\n' +
+    '상상 유형: ' + res.type.e + ' ' + res.type.n + ' (' + res.type.s + ')\n' +
+    SCENE_ORDER.map(k => SCENES[k].n + ' ' + res.scene[k] + '%').join(' · ') + '\n' +
+    '네 머릿속 사과는 얼마나 선명해? 👉 ' + baseUrl() + resultHash(res);
+}
+function initShare() {
+  $('copyLink').addEventListener('click', () => { if (S.res) copyText(baseUrl() + resultHash(S.res), '결과 링크를 복사했어요. 친구가 열면 두 사람 머릿속 화면을 견줄 수 있어요.'); });
+  $('copyText').addEventListener('click', () => { if (S.res) copyText(resultText(S.res), '결과 글을 복사했어요.'); });
+  $('saveImg').addEventListener('click', saveImage);
+  $('again').addEventListener('click', () => { showOnly('start'); window.scrollTo(0, 0); });
+  $('retry').addEventListener('click', startTest);
+  $('doneX').addEventListener('click', () => DONE.hide());
+  $('fGo').addEventListener('click', () => { history.pushState(null, '', baseUrl()); showOnly('start'); startTest(); });
+}
+/* 친구가 보낸 결과 — 내가 테스트를 마치면 두 사람 화면을 나란히 보여 준다 */
+function showFriend(res) {
+  S.friend = res;
+  showOnly('friend');
+  $('friendCard').style.setProperty('--agc', res.st.c);
+  $('fBody').innerHTML = '<div class="hero">' + heroHTML(res, '친구의 상상 선명도') + '</div>' +
+    '<p class="lsum">상상 유형은 <b>' + res.type.e + ' ' + res.type.n + '</b> — ' + esc(res.type.s) + '. 장면마다 얼마나 선명한지 볼까요?</p>' +
+    '<div class="bars" style="margin-top:12px">' + fillBars(sceneBars(res)) + '</div>' +
+    '<p class="lsum" style="margin-top:14px">나도 해 보면 <b>두 사람의 머릿속 화면</b>을 나란히 보여 드려요.</p>';
+}
+
+/* ── 지난 결과(이 기기에만) ── */
+const okArr = (a, lo, hi) => Array.isArray(a) && a.length === 4 && a.every(v => Number.isInteger(v) && v >= lo && v <= hi);
+function hist() {
+  const h = store('hist');
+  return Array.isArray(h) ? h.filter(r => r && okArr(r.a, 4, 20) && okArr(r.c, 1, 5) && fmtD(r.d)) : [];
+}
+function addHist(r) { const h = hist(); h.push(r); store('hist', h.slice(-30)); }
+function renderHist() {
+  const h = hist(), body = $('histBody');
+  $('histClear').classList.toggle('hide', !h.length);
+  if (!h.length) {
+    body.innerHTML = '<p class="muted small" style="margin:0">테스트를 마치면 날짜와 점수가 이 기기에만 남아요. 다음에 다시 하면 지난 점수와 견줘 줍니다.</p>';
+    return;
+  }
+  body.innerHTML = '<ul class="hist">' + h.slice(-6).reverse().map(r => {
+    const res = makeRes(r.a, r.c);
+    return '<li><span class="hd">' + fmtD(r.d).replace(/^\d{4}\. /, '') + '</span><span class="he" aria-hidden="true">' + res.st.e +
+      '</span><span class="hb"><i style="width:' + Math.max(3, res.p) + '%;background:' + res.st.c + '"></i></span><span class="hs">' + res.sum + '점</span></li>';
+  }).join('') + '</ul><p class="muted small" style="margin:8px 0 0">최근 6번까지 보여 줍니다. 기록은 이 기기에만 있어요.</p>';
+}
+function initHist() {
+  $('histClear').addEventListener('click', () => {
+    if (!confirm('이 기기에 남은 지난 결과를 모두 지울까요?')) return;
+    store('hist', []); renderHist(); showLast(); toast('지난 결과를 지웠어요.');
+  });
+  renderHist();
+}
+/* 옆 칸·안내 글의 그림과 표 */
+function initSide() {
+  $('sideLadder').innerHTML = STAGES.map(s => '<li style="--sc:' + s.c + '"><i aria-hidden="true">' + s.e + '</i><span><b>' + s.n + '</b><em>' + s.term + '</em></span><small>' + rangeOf(s) + '</small></li>').join('');
+  $('sideKey').innerHTML = KEY_FACTS.map(k => '<li><i aria-hidden="true">' + k[0] + '</i><span><b>' + k[1] + '</b><small>' + k[2] + '</small></span></li>').join('');
+  $('appleRow').innerHTML = APPLE5.map((a, i) => '<li>' + appleTile(APPLE_V[i]) + '<b>' + a[0] + '</b><small>' + a[1] + '</small></li>').join('');
+  $('infoTbl').innerHTML = SCENE_ORDER.map((g, n) => '<tr><td><b>' + SCENES[g].e + ' 장면 ' + (n + 1) + '</b><br>' + SCENES[g].long + '</td><td>' +
+    QS.slice(0, N_A).filter(q => q.g === g).map(q => q.il + ' ' + esc(q.q)).join('<br>') + '</td></tr>').join('') +
+    '<tr><td><b>2부</b><br>다른 감각</td><td>' + QS.slice(N_A).map(q => q.il + ' ' + esc(q.q) + ' <em>(' + SENSES[q.g].n + ')</em>').join('<br>') + '</td></tr>';
+  $('typeTbl').innerHTML = TYPE_ORDER.map(k => '<li><i aria-hidden="true">' + TYPES[k].e + '</i><span><b>' + TYPES[k].n + '</b><small>' + TYPES[k].s + '</small></span></li>').join('');
+}
+
+/* 화면 고르기 */
+function showOnly(which) {
+  $('friendCard').classList.toggle('hide', which !== 'friend');
+  $('startCard').classList.toggle('hide', which !== 'start');
+  $('qCard').classList.toggle('hide', which !== 'q');
+  $('resCard').classList.toggle('hide', which !== 'res');
+  if (which !== 'res') DONE.hide();
+  if (which === 'start') showLast();
+  AD.sync();
+}
+
+/* ════════════════════════════════════════════════════════════
+   결과 그림 (1080×1350 PNG) — 인스타·카톡에 올리기 좋은 세로 4:5
+   글꼴은 기기 글꼴(맑은 고딕·애플 SD 고딕)로 그린다. 그림 안에 주소는 넣지 않는다.
+   ════════════════════════════════════════════════════════════ */
+const FONT = '"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif';
+const EMOJI = '"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif';
+function rr(g, x, y, w, h, r) {
+  g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r);
+  g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath();
+}
+async function drawResult(res, date) {
+  const W = 1080, H = 1350, cv = document.createElement('canvas');
+  cv.width = W; cv.height = H;
+  const g = cv.getContext('2d');
+  const T = res.st, Y = res.type;
+  const F = (w, s) => w + ' ' + s + 'px ' + FONT + ',' + EMOJI;
+  /* 바탕 */
+  const bg = g.createLinearGradient(0, 0, W, H);
+  bg.addColorStop(0, T.soft); bg.addColorStop(1, '#f3eefd');
+  g.fillStyle = bg; g.fillRect(0, 0, W, H);
+  g.fillStyle = '#fff'; rr(g, 60, 60, W - 120, H - 120, 44); g.fill();
+  g.strokeStyle = T.c + '55'; g.lineWidth = 3; g.stroke();
+
+  g.textBaseline = 'alphabetic'; g.textAlign = 'left';
+  g.fillStyle = '#6d28d9'; g.font = F('800', 34);
+  g.fillText('🍎 아판타시아 테스트', 120, 150);
+  g.fillStyle = '#64748b'; g.font = F('700', 28); g.textAlign = 'right';
+  g.fillText(fmtD(date), W - 120, 150);
+  g.textAlign = 'left';
+
+  /* 머릿속 화면 + 점수 */
+  g.fillStyle = T.soft; rr(g, 120, 190, W - 240, 350, 30); g.fill();
+  const im = await svgImage(mindArt(res.v, T.c), 640, 600);
+  if (im) g.drawImage(im, 150, 214, 320, 300);
+  g.fillStyle = '#475569'; g.font = F('800', 32); g.fillText('나의 상상 선명도', 510, 272);
+  g.fillStyle = T.c; g.font = F('900', 136); g.fillText(String(res.sum), 502, 410);
+  const pw = g.measureText(String(res.sum)).width;
+  g.font = F('900', 56); g.fillText('점', 512 + pw, 410);
+  g.fillStyle = '#64748b'; g.font = F('700', 30); g.fillText('/ 80점', 512 + pw + 70, 410);
+  const bt = T.e + ' ' + T.n;
+  g.font = F('900', 32);
+  const bw = g.measureText(bt).width + 48;
+  g.fillStyle = T.c; rr(g, 510, 440, bw, 52, 26); g.fill();
+  g.fillStyle = '#fff'; g.fillText(bt, 534, 477);
+  g.fillStyle = '#475569'; g.font = F('700', 26); g.fillText(T.term, 514, 524);
+
+  /* 상상 유형 */
+  g.fillStyle = '#f5f3fa'; rr(g, 120, 566, W - 240, 128, 26); g.fill();
+  g.fillStyle = '#1f1b2e'; g.font = F('400', 70); g.fillText(Y.e, 148, 655);
+  g.font = F('900', 40); g.fillText('상상 유형 · ' + Y.n, 256, 622);
+  g.fillStyle = '#475569'; g.font = F('700', 28); g.fillText(Y.s, 256, 668);
+
+  /* 막대 두 묶음 */
+  const group = (title, y0, order, map, val, step) => {
+    g.fillStyle = '#1f1b2e'; g.font = F('900', 30); g.textAlign = 'left'; g.fillText(title, 120, y0);
+    order.forEach((k, i) => {
+      const y = y0 + 20 + i * step, v = val[k], x0 = 350, w2 = W - 350 - 230;
+      g.fillStyle = '#1f1b2e'; g.font = F('800', 27); g.textAlign = 'left'; g.fillText(map[k].e + ' ' + map[k].n, 130, y + 28);
+      g.fillStyle = '#e9e6f2'; rr(g, x0, y + 6, w2, 26, 13); g.fill();
+      if (v > 0) { g.fillStyle = map[k].c; rr(g, x0, y + 6, Math.max(26, w2 * v / 100), 26, 13); g.fill(); }
+      g.fillStyle = '#1f1b2e'; g.font = F('900', 27); g.textAlign = 'right'; g.fillText(v + '%', W - 130, y + 29); g.textAlign = 'left';
+    });
+  };
+  group('장면별 선명도', 746, SCENE_ORDER, SCENES, res.scene, 48);
+  group('오감 상상', 990, SENSE_ALL, SENSES, res.sense, 46);
+
+  /* 아래 */
+  g.fillStyle = '#64748b'; g.font = F('700', 24); g.textAlign = 'center';
+  g.fillText('재미와 자기 이해용 테스트예요 · 의학적 진단이 아니에요', W / 2, 1266);
+  return cv;
+}
+async function saveImage() {
+  if (!S.res) return;
+  try {
+    const cv = await drawResult(S.res, S.resDate);
+    const blob = await canvasBlob(cv, 'image/png');
+    const name = 'aphantasia_test_' + S.resDate.replace(/-/g, '') + '.png';
+    window.__lastFile = { name, size: blob.size };
+    download(blob, name);
+    DONE.show('결과 그림(' + name + ')을 저장했어요.', [
+      '휴대폰은 <b>다운로드</b> 또는 <b>파일</b> 앱에서 찾을 수 있어요. 사진첩에 넣으려면 그림을 열어 「이미지 저장」을 누르세요.',
+      '가족이나 친구에게 결과 링크를 보내 보세요. 같은 사과를 떠올려도 서로 얼마나 다르게 보는지 견줄 수 있어요.'
+    ]);
+  } catch (e) {
+    toast('그림을 만들지 못했어요. 결과 글 복사를 써 주세요.', 4200);
+  }
+}
+
+/* ════════════════════════════════════════════════════════════
+   그림 — 머릿속 화면에 뜬 사과 한 알. 선명도 v(0~1)만큼 또렷해진다
+     v = 0     점선 윤곽만(그림이 없다)
+     v 가 클수록 흐림(blur)이 줄고 색이 진해지고, 1 에 가까우면 반짝임이 붙는다
+   같은 id 의 필터·그라데이션이 숨은 카드 안에 먼저 있으면 크롬이 다른 곳 그림을 비워 그린다
+   → 그릴 때마다 id 에 번호를 붙인다
+   ════════════════════════════════════════════════════════════ */
+const APPLE_BODY = 'M50 31 C38 20 13 24 13 51 C13 75 31 93 42 93 C46 93 48 91 50 91 C52 91 54 93 58 93 C69 93 87 75 87 51 C87 24 62 20 50 31Z';
+let artSeq = 0;
+/* 100×100 칸에 그린 사과 조각(바깥 svg 없이). 어두운 바탕 위에 그린다 */
+function appleParts(v) {
+  v = clamp(v, 0, 1);
+  if (v <= 0.001) {
+    return '<path d="' + APPLE_BODY + '" fill="none" stroke="#94a3b8" stroke-width="2.4" stroke-dasharray="4 6" stroke-linecap="round" opacity=".6"/>' +
+      '<path d="M50 31 C50 23 52 17 56 12" fill="none" stroke="#94a3b8" stroke-width="2.4" stroke-dasharray="3 5" stroke-linecap="round" opacity=".6"/>';
+  }
+  const n = ++artSeq, f = 'af' + n, gr = 'ag' + n;
+  const blur = (Math.pow(1 - v, 1.35) * 6.5).toFixed(2), sat = (0.08 + v * 1.12).toFixed(2), op = (0.34 + 0.66 * v).toFixed(2);
+  let s = '<defs><filter id="' + f + '" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="' + blur + '"/>' +
+    '<feColorMatrix type="saturate" values="' + sat + '"/></filter>' +
+    '<radialGradient id="' + gr + '" cx=".36" cy=".3" r=".85"><stop offset="0" stop-color="#ff7a6b"/><stop offset=".55" stop-color="#e11d2e"/><stop offset="1" stop-color="#9f1239"/></radialGradient></defs>' +
+    '<g filter="url(#' + f + ')" opacity="' + op + '">' +
+    '<path d="' + APPLE_BODY + '" fill="url(#' + gr + ')"/>' +
+    '<path d="M50 31 C50 23 52 17 56 12" fill="none" stroke="#a16207" stroke-width="4" stroke-linecap="round"/>' +
+    '<path d="M56 17 C62 6 75 5 82 10 C77 21 64 23 56 17Z" fill="#22c55e"/>' +
+    '<path d="M58 16 C66 12 73 10 80 10" fill="none" stroke="#15803d" stroke-width="1.6" stroke-linecap="round"/>' +
+    '<path d="M25 46 C26 38 32 32 39 31" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round" opacity=".78"/>' +
+    '<ellipse cx="30" cy="57" rx="3" ry="5" fill="#fff" opacity=".4"/></g>';
+  if (v >= 0.93) {
+    const star = (x, y, r) => '<path d="M' + x + ' ' + (y - r) + ' Q' + x + ' ' + y + ' ' + (x + r) + ' ' + y + ' Q' + x + ' ' + y + ' ' + x + ' ' + (y + r) + ' Q' + x + ' ' + y + ' ' + (x - r) + ' ' + y + ' Q' + x + ' ' + y + ' ' + x + ' ' + (y - r) + 'Z" fill="#fde68a"/>';
+    s += star(92, 32, 8) + star(8, 22, 5.5) + star(93, 80, 5);
+  }
+  return s;
+}
+/* 머릿속 화면 — 눈을 감은 어둠 속에 사과가 뜬다. c 는 테두리 색(단계 색) */
+function mindArt(v, c) {
+  const n = ++artSeq, bg = 'mb' + n;
+  return '<svg class="mind" viewBox="0 0 160 150" aria-hidden="true"><defs>' +
+    '<radialGradient id="' + bg + '" cx=".5" cy=".42" r=".8"><stop offset="0" stop-color="#27304a"/><stop offset="1" stop-color="#0b1020"/></radialGradient></defs>' +
+    '<circle cx="24" cy="138" r="6" fill="#141b30" stroke="' + c + '" stroke-width="2.5"/>' +
+    '<circle cx="42" cy="123" r="10" fill="#141b30" stroke="' + c + '" stroke-width="3"/>' +
+    '<rect x="8" y="5" width="144" height="112" rx="34" fill="url(#' + bg + ')" stroke="' + c + '" stroke-width="4"/>' +
+    '<g transform="translate(37 9) scale(.86)">' + appleParts(v) + '</g></svg>';
+}
+/* 작은 사과 칸(시작 카드·안내 글의 다섯 단계) */
+function appleTile(v) {
+  const n = ++artSeq, bg = 'tb' + n;
+  return '<svg viewBox="0 0 100 100" aria-hidden="true"><defs>' +
+    '<radialGradient id="' + bg + '" cx=".5" cy=".42" r=".8"><stop offset="0" stop-color="#27304a"/><stop offset="1" stop-color="#0b1020"/></radialGradient></defs>' +
+    '<rect x="2" y="2" width="96" height="96" rx="22" fill="url(#' + bg + ')"/>' +
+    '<g transform="translate(14 13) scale(.72)">' + appleParts(v) + '</g></svg>';
+}
+const APPLE_V = [0, 0.25, 0.5, 0.78, 1];
+/* 보기 칸의 작은 그림 — 문항 이모지를 선명도 다섯 단계로(색 빼기·흐리게는 CSS 가 한다) */
+const optTile = (em, lv) => '<span class="vt v' + (lv + 1) + '" aria-hidden="true"><i>' + em + '</i></span>';
+/* 결과 그림(캔버스)에 쓰려고 SVG 를 그림으로 바꿔 둔다 */
+function svgImage(svg, w, h) {
+  return new Promise(res => {
+    const im = new Image();
+    im.onload = () => res(im); im.onerror = () => res(null);
+    im.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" width="' + (w || 640) + '" height="' + (h || 600) + '" '));
+  });
+}
+
+/* ════════════════════════════════════════════════════════════
+   인앱 브라우저 (네이버·카카오톡 앱 안에서 열었을 때)
+
+   앱 안 화면은 OS 가 주는 WebView 인데 내려받기 기능이 없다. blob: 주소를 넘기면
+   아무 일도 일어나지 않고 끝난다(카카오 공식 안내: a[download] 는 안드로이드만,
+   iOS 는 data: 주소 방식). 서버가 없는 도구라 응답 헤더로 내려줄 수도 없다.
+     ① 저장은 blob: 대신 data: 주소로 시도한다
+     ② 시작하기 전에 창을 띄워 브라우저를 옮기게 한다 — 다 쓰고 나서 옮기면
+        내용을 다시 써야 한다(내용은 그 탭에만 보관)
+     ③ 아이폰은 사파리를 강제로 열 수 없어 주소 복사 + 메뉴 안내로 간다
+   ════════════════════════════════════════════════════════════ */
+const UA = navigator.userAgent || '';
+const IA = {
+  naver: /NAVER\(inapp/i.test(UA),
+  kakao: /KAKAOTALK/i.test(UA),
+  line: /\bLine\//i.test(UA),
+  ios: /iPhone|iPad|iPod/i.test(UA),
+  android: /Android/i.test(UA)
+};
+IA.on = IA.naver || IA.kakao || IA.line ||
+  /Instagram|FBAN|FBAV|FB_IAB|DaumApps|everytimeApp|band\/|KAKAOSTORY/i.test(UA) ||
+  (IA.android && /;\s*wv\)/i.test(UA));   /* 안드로이드 WebView 표시 */
+
+/* 다른 브라우저로 넘기기. 앱마다 길이 달라 순서대로 고른다 */
+function externalUrl() {
+  const url = location.href;
+  if (IA.kakao) return 'kakaotalk://web/openExternal?url=' + encodeURIComponent(url);
+  if (IA.line) return url + (url.indexOf('?') >= 0 ? '&' : '?') + 'openExternalBrowser=1';
+  /* 안드로이드는 크롬을 직접 연다. 크롬이 없으면 fallback 주소로 되돌아온다 */
+  if (IA.android) return 'intent://' + url.replace(/^https?:\/\//i, '') +
+    '#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(url) + ';end';
+  return '';          /* 아이폰은 사파리를 강제로 열 수 없다 */
+}
+function copyAddr(guide) {
+  const url = location.href;
+  const done = () => toast(guide ? '주소를 복사했습니다. 사파리를 열고 붙여 넣거나, 오른쪽 아래 메뉴에서 「다른 브라우저로 열기」를 누르세요.' : '주소를 복사했습니다.', 5200);
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(url).then(done, () => fallbackCopy(url, done)); return; }
+  } catch (e) { /* 아래로 */ }
+  fallbackCopy(url, done);
+}
+function fallbackCopy(text, done) {
+  const t = document.createElement('textarea');
+  t.value = text; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;left:-9999px;top:0';
+  document.body.appendChild(t); t.select(); t.setSelectionRange(0, text.length);
+  try { document.execCommand('copy'); done(); } catch (e) { toast('주소를 길게 눌러 복사해 주세요.', 4200); }
+  t.remove();
+}
+/* 앱 안에서는 blob: 이 통하지 않아 data: 주소로 바꿔 넘긴다.
+   data: 는 문자열이라 너무 크면 앱이 통째로 거부한다 — 상한을 둔다 */
+function downloadInApp(blob, name) {
+  const how = () => '위쪽 「' + $('iaGo').textContent + '」를 눌러 주세요.';
+  if (blob.size > 10 * 1024 * 1024) { toast('앱 안에서는 10MB가 넘는 파일을 저장할 수 없습니다. ' + how(), 5600); return; }
+  const go = href => {
+    const a = document.createElement('a');
+    a.href = href; a.download = name; a.rel = 'noopener';
+    document.body.appendChild(a); a.click(); a.remove();
+  };
+  const fr = new FileReader();
+  fr.onload = () => { try { go(fr.result); } catch (e) { /* 안내로 넘어간다 */ } };
+  fr.onerror = () => toast('앱 안에서는 저장이 막혀 있습니다. ' + how(), 5200);
+  fr.readAsDataURL(blob);
+}
+/* 앱 안에서 열렸으면 작성을 막고 창을 띄운다.
+   띠만 띄워 두면 다 채운 뒤에야 저장이 안 되는 걸 알게 되는데,
+   입력은 그 탭에만 있어서 브라우저를 옮기는 순간 처음부터 다시 써야 한다 */
+function initInApp() {
+  if (!IA.on) return;
+  const app = IA.naver ? '네이버 앱' : IA.kakao ? '카카오톡' : IA.line ? '라인' : '앱';
+  const copyOnly = IA.ios && !IA.kakao && !IA.line;   /* 아이폰은 사파리를 강제로 열 수 없다 */
+  /* 카카오·라인은 앱의 자체 통로(kakaotalk:// · openExternalBrowser)로 기본 브라우저가 열린다.
+     크롬을 콕 집어 여는 것은 안드로이드 intent:// 뿐이라 단추 문구와 순서를 나눈다 */
+  const chromeIntent = IA.android && !IA.kakao && !IA.line;
+
+  document.body.classList.add('inapp');
+  $('iaMsg').textContent = app + ' 안에서는 결과 그림 저장이 안 될 수 있어요.';
+  $('doneInapp').classList.remove('hide');
+
+  $('iaDesc').innerHTML = '<b>' + app + '</b> 안에서 열렸습니다. 테스트와 결과 링크 복사는 그대로 되지만, ' +
+    '<b>결과 그림 저장이 되지 않을 수 있고</b> 지난 결과 기록도 이 앱 안에만 남습니다.';
+  const steps = copyOnly
+    ? ['아래 <b>주소 복사</b>를 누르세요.',
+       '오른쪽 아래 <b>메뉴</b>에서 「다른 브라우저로 열기」를 누르거나, <b>사파리</b> 주소창에 붙여 넣으세요.']
+    : chromeIntent
+      ? ['아래 <b>크롬에서 열기</b>를 누르세요.',
+         '크롬이 없으면 오른쪽 위 <b>메뉴</b>에서 「다른 브라우저로 열기」를 누르세요.']
+      : ['아래 <b>다른 브라우저로 열기</b>를 누르세요.',
+         '열리지 않으면 ' + (IA.ios ? '화면의' : '오른쪽 위') + ' <b>메뉴</b>에서 「다른 브라우저로 열기」를 누르세요.'];
+  $('iaSteps').innerHTML = steps.map(s => '<li>' + s + '</li>').join('');
+  const label = copyOnly ? '주소 복사' : chromeIntent ? '크롬에서 열기' : '다른 브라우저로 열기';
+  $('iaGo').textContent = label;
+  $('iaGo2').textContent = label;
+  $('doneGo').textContent = label;
+  $('iaSub').textContent = copyOnly
+    ? '사파리에 붙여 넣거나, 오른쪽 아래 메뉴에서 「다른 브라우저로 열기」를 누르세요.'
+    : '테스트와 결과 링크 복사는 그대로 돼요. 그림을 저장하려면 브라우저를 옮겨 주세요.';
+
+  /* 윗머리 띠를 ✕ 로 닫았으면 새로 고쳐도 띠는 다시 띄우지 않는다 */
+  let hidden = false;
+  try { hidden = sessionStorage.getItem('aphantasia_test.iahide') === '1'; } catch (e) { /* 무시 */ }
+  if (hidden) document.body.classList.remove('inapp');
+  /* 테스트는 앱 안에서도 된다 — 막는 창은 띄우지 않고, 그림 저장은 data: 주소로 돌려 받는다(downloadInApp) */
+}
+/* 창이 떠 있는 동안에는 뒤쪽 입력칸을 아예 만지지 못하게 한다 */
+function lockInApp(on) {
+  document.body.classList.toggle('ia-lock', on);
+  const w = document.querySelector('.wrap');
+  if (on) w.setAttribute('inert', ''); else w.removeAttribute('inert');
+  if (!on) $('iaModal').blur();
+}
+/* 아이폰에서 주소를 복사했으면 창 안에서 바로 알려 준다 — 토스트는 창 위에 잠깐 떴다 사라진다 */
+function iaCopied() {
+  $('iaDesc').innerHTML = '주소를 <b>복사했습니다.</b> 이제 <b>사파리</b>를 열고 주소창에 붙여 넣으세요.';
+  $('iaSteps').innerHTML = '<li>홈 화면에서 <b>사파리</b>를 엽니다.</li>' +
+    '<li>주소창을 길게 눌러 <b>붙여넣기</b> 하세요.</li>' +
+    '<li>또는 이 화면 오른쪽 아래 <b>메뉴</b> → 「다른 브라우저로 열기」.</li>';
+}
+
+/* ════════════════════════════════════════════════════════════
+   광고 (카카오 애드핏) — 자리는 여기 한 곳에서만 만든다
+   · 한 화면 3곳 (애드핏 운영정책: 한 페이지 4개 초과 게재 금지 · 본문 320×100 은 두지 않는다)
+     모바일 ① 맨 위 320×50 ② 저장 완료 카드 300×250 ③ 하단 오버형 320×50
+     PC     ① 맨 위 320×50 ② 옆 칸 맨 위(지난 결과 위) 320×50 ③ 저장 완료 카드 300×250
+   · ins 는 자리마다 미리 만들어 두고 ba.min.js 는 맨 끝에 한 번만 부른다 —
+     애드핏 로더는 자기가 뜰 때 있는 ins 만 읽어서, 뒤늦게 넣은 ins 는 빈 채로 남는다
+   · 시작·문항·결과 카드가 화면에 있는 동안, 앱 안 안내 창을 띄운 동안에는 오버형을 내려 둔다
+     (핵심 행동 중 광고 노출 금지 · 단추 옆 오클릭 방지)
+   · 저장 완료 광고는 창으로 덮지 않고 본문에 카드로 펼친다(「콘텐츠를 덮거나 가리는 영역에 광고 배치 금지」)
+   · 앱 안에서 막는 창이 떠 있으면 오버형을 올리지 않는다
+   ※ 단위 ID 는 애드핏에서 크기별로 따로 발급받아 아래 units 에만 적으면 된다.
+     DAN-XXXX… 로 남아 있는 자리는 점선 자리표시자만 그리고 요청은 보내지 않는다.
+     같은 ID 를 한 화면에 함께 뜨는 두 자리에 쓰면 두 번 노출되어 정책 위반이다. */
+const AD = {
+  /* 애드핏 배너 크기는 160×600 · 250×250 · 300×250 · 320×100 · 320×50 · 728×90 뿐인데,
+     이 도구는 그중 휴대폰에서도 들어가는 320×50 · 300×250 만 쓴다 */
+  units: {
+    /* 2026-12-17 NK2 가 단위 200개 한도에 차서, 사용자 결정으로 NK2 의 공통 단위(top·side_pc·done·anchor)를 여러 도구가 함께 쓴다 */
+    top:     { id: 'DAN-iqriIsImjUgXfTNf', w: 320, h: 50 },   /* 맨 위 · 모바일과 PC 크기가 같아 하나로 겸한다 */
+    side_pc: { id: 'DAN-bw9wMeKLR8jGkCwO', w: 320, h: 50 },   /* PC 옆 칸 맨 위(지난 결과 위) */
+    done:    { id: 'DAN-q3Y01x2Nm2smtG9V', w: 300, h: 250 },  /* 저장 완료 카드 */
+    anchor:  { id: 'DAN-rleDBrRRmQsRIal5', w: 320, h: 50 }    /* 모바일 하단 오버형 */
+  },
+
+  iframeOk: true,   /* iframe 안에서도 띄운다(다른 도구들과 같게). 끄려면 false */
+  popup: true,      /* 저장 완료 카드 */
+  overlay: true,    /* 하단 오버형 */
+  init() {
+    if (this.started) return;
+    this.started = true;
+    this.off = window.top !== window.self && !this.iframeOk;
+    this.pc = window.matchMedia('(min-width:980px)').matches;
+    if (this.off) { document.body.classList.add('no-ad'); return; }  /* 빈 자리가 남지 않게 접는다 */
+    this.put($('ad-top'), 'top');
+    if (this.pc) this.put($('ad-side'), 'side_pc');
+    /* 숨어 있는 자리(하단 오버형·저장 완료 카드)는 화면에 나온 다음에 부른다 —
+       안 보이는 동안 부르면 보는 사람 없이 노출만 잡히고, 애드핏도 「노출수를 인위적으로 늘리는 수단」을 금지한다 */
+    this.load();
+  },
+  /* 자리에 ins 를 만들어 둔다. 단위 ID 를 아직 안 넣었으면 점선 자리만 그리고 요청은 보내지 않는다.
+     높이는 min-height 로 — 내려온 광고가 적어 놓은 높이보다 길어도 잘리지 않게 */
+  put(box, key, preload) {
+    const u = this.units[key];
+    if (!box || !u || box.dataset.ad) return;
+    if (document.querySelectorAll('ins.kakao_ad_area').length >= 4) return;
+    box.dataset.ad = key;
+    box.style.width = u.w + 'px';
+    if (/XXXX/.test(u.id)) { box.style.height = u.h + 'px'; box.innerHTML = '<div class="ad-ph">광고 ' + u.w + ' × ' + u.h + '</div>'; return; }
+    box.style.minHeight = u.h + 'px';
+    /* 광고가 안 내려오면 빈 칸이 남는다 — 공식 콜백으로 접는다. 단위가 여럿이면 이름이 서로 달라야 한다 */
+    const fail = 'adNone_' + key;
+    window[fail] = () => {
+      box.classList.add('ad-none');
+      if (key === 'anchor') { this.closed = true; this.sync(); }
+      if (key === 'done') { const w = $('doneAd'); if (w) w.classList.add('ad-none'); }
+    };
+    const ins = document.createElement('ins');
+    ins.className = 'kakao_ad_area'; ins.style.display = 'none';
+    ins.setAttribute('data-ad-unit', u.id);
+    ins.setAttribute('data-ad-width', String(u.w));
+    ins.setAttribute('data-ad-height', String(u.h));
+    ins.setAttribute('data-ad-onfail', fail);
+    /* preload 를 켜면 애드핏이 「보이는 자리인가」 검사를 건너뛰고 0.7초마다 도는
+       preload 차례에 그려 넣는다 — 방금 펼친 자리를 바로 채우려고 쓴다 */
+    if (preload) ins.setAttribute('data-ad-preload', 'Y');
+    box.appendChild(ins);
+    this.need = true;
+  },
+  /* 숨어 있던 자리를 화면에 내놓은 뒤에 부른다. 기다리지 않게 render 도 한 번 찔러 준다 */
+  show(box, key) {
+    if (this.off || !this.started || !box || box.dataset.ad) return;
+    this.put(box, key, true);
+    this.load();
+    try {
+      const ins = box.querySelector('ins');
+      if (ins && window.adfit && typeof window.adfit.render === 'function') window.adfit.render(ins);
+    } catch (e) { /* 안 되면 0.7초 뒤 preload 차례가 채운다 */ }
+  },
+  load() {
+    if (!this.need || this.loaded) return;
+    this.loaded = true;
+    const s = document.createElement('script');
+    s.type = 'text/javascript'; s.async = true;
+    s.src = 'https://t1.kakaocdn.net/kas/static/ba.min.js';
+    document.body.appendChild(s);
+  },
+  onScreen(el) {
+    if (!el || el.classList.contains('hide')) return false;
+    const r = el.getBoundingClientRect();
+    return r.height > 0 && r.bottom > 0 && r.top < window.innerHeight;
+  },
+  /* 하단 오버형 — 아래쪽 안내 글(뜻·사과 다섯 단계·문항 표·계산법·자주 묻는 질문)을 읽는 구간에서만 올라온다.
+     시작·문항·결과·완료 카드 가운데 하나라도 화면에 보이면 내린다. 앱 안 안내 창이 떠 있어도 내린다 */
+  sync() {
+    if (this.off || this.pc || !this.overlay || !this.started) return;
+    const modal = document.body.classList.contains('ia-lock');
+    const ae = document.activeElement;
+    const typing = !!(ae && ae.closest && ae.closest('#main') &&
+      (/^(SELECT|TEXTAREA)$/.test(ae.tagName) || (ae.tagName === 'INPUT' && !/^(checkbox|radio|button|file|range|color)$/.test(ae.type))));
+    const working = WORK_CARDS.some(id => this.onScreen($(id)));
+    const show = !this.closed && !modal && !typing && !working && window.scrollY > 320;
+    const was = document.body.classList.contains('anch');
+    const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+    $('anchor').classList.toggle('on', show);
+    document.body.classList.toggle('anch', show);
+    /* 이미 맨 아래였으면 늘어난 여백만큼 다시 내려 마지막 줄이 바에 가리지 않게 */
+    if (show && !was && atBottom) window.scrollTo(0, document.documentElement.scrollHeight);
+    if (show) this.show($('ad-anchor'), 'anchor');
+  },
+  /* 결과 그림을 저장하면 완료 카드를 펼치고 그쪽을 보여 준다 — 창으로 덮지 않는다 */
+  done(msg, steps) {
+    $('doneMsg').textContent = msg;
+    $('doneSteps').innerHTML = (steps || []).map(x => '<li>' + x + '</li>').join('');
+    $('doneCard').classList.remove('hide');
+    if (this.popup && !this.off) this.show($('ad-done'), 'done');
+    clearTimeout(this.goT);
+    this.goT = setTimeout(() => { $('doneCard').scrollIntoView({ behavior: 'smooth', block: 'center' }); this.sync(); }, 250);
+  },
+  hideDone() { $('doneCard').classList.add('hide'); this.sync(); }
+};
+/* 오버형을 내려 두는 카드 — 시작·문항·결과·친구 결과·저장 완료. 답을 고르거나 결과를 보는 동안에는 광고를 올리지 않는다 */
+const WORK_CARDS = ['startCard', 'qCard', 'resCard', 'friendCard', 'doneCard'];
+/* 저장 완료 카드 — 화면 코드(j05)는 DONE 으로 부른다 */
+const DONE = { show: (msg, steps) => AD.done(msg, steps), hide: () => AD.hideDone() };
+
+/* ════════════════════════════════════════════════════════════
+   시작 — 주소의 # 뒤를 보고 화면을 고른다
+     #r=12.9.14.7-4312   친구가 보낸 결과(네 장면 합계 4~20 · 네 감각 값 1~5)
+     그 밖                시작 화면
+   ════════════════════════════════════════════════════════════ */
+function goExternal() {
+  const u = externalUrl();
+  if (u) location.href = u; else { copyAddr(true); iaCopied(); }
+}
+function route() {
+  const h = location.hash || '';
+  $('toast').classList.remove('show');
+  if (/^#r=/.test(h)) {
+    const res = parseHash(h);
+    if (res) { showFriend(res); return 'friend'; }
+    showOnly('start');
+    toast('결과 링크가 잘렸거나 바뀌었어요. 테스트를 직접 해 보세요.', 5200);
+    return 'bad';
+  }
+  showOnly('start');
+  return 'start';
+}
+function init() {
+  initInApp();
+  initStart();
+  initQ();
+  initShare();
+  initSide();
+  initHist();
+  route();
+  window.addEventListener('hashchange', () => { route(); window.scrollTo(0, 0); });
+
+  $('iaGo').addEventListener('click', goExternal);
+  $('iaGo2').addEventListener('click', goExternal);
+  $('doneGo').addEventListener('click', goExternal);
+  $('iaStay').addEventListener('click', () => lockInApp(false));
+  $('iaX').addEventListener('click', () => { document.body.classList.remove('inapp'); try { sessionStorage.setItem('aphantasia_test.iahide', '1'); } catch (e) { /* 무시 */ } });
+
+  const adSync = () => AD.sync();
+  window.addEventListener('scroll', adSync, { passive: true });
+  window.addEventListener('resize', adSync);
+  document.addEventListener('focusin', adSync);
+  document.addEventListener('focusout', () => setTimeout(adSync, 60));
+  $('anchorX').addEventListener('click', () => { AD.closed = true; AD.sync(); });
+  if (IA.on) $('doneInapp').classList.remove('hide');
+  AD.init();
+}
+window.addEventListener('error', e => { (window.__errs = window.__errs || []).push(String(e.message)); });
+init();
+</script>
+</body>
+</html>
